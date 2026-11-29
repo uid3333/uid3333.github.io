@@ -1,0 +1,41 @@
+{
+  "name": "Wave-FM — Онлайн Радио",
+  "short_name": "Wave FM",
+  "description": "Wave FM — современная онлайн-радиостанция: слушайте прямой эфир на сайте, смотрите, что играло в эфире, и открывайте 30-секундные превью треков чарта, не покидая страницу.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#121212",
+  "theme_color": "#1e88e5",
+  "categories": ["music", "entertainment", "radio"],
+  "icons": [
+    {
+      "src": "https://www.luklukin.ru/zerkala/assets/favicon.svg",
+      "type": "image/svg+xml",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Прямой эфир",
+      "short_name": "Эфир",
+      "description": "Запустить поток Wave FM",
+      "url": "/?play=live",
+      "icons": [
+        {
+          "src": "/icons/play-96x96.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
