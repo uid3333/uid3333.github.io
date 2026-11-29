@@ -1,0 +1,2843 @@
+<html lang="ru"><head><script>window.pusk=window.pusk||function(){(pusk.q=pusk.q||[]).push(arguments)};</script><script async="" src="/__pusk/t.js?v=3" data-pusk-counter=""></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wave FM — онлайн-радиостанция: слушать эфир, что играло в эфире и чарт</title>
+<meta name="description" content="Wave FM — современная онлайн-радиостанция: слушайте прямой эфир на сайте, смотрите, что играло в эфире, и открывайте 30-секундные превью треков чарта, не покидая страницу.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Wave FM — онлайн-радиостанция">
+<meta property="og:description" content="Прямой эфир, что играло в эфире, и чарт станции из 40 треков с превью прямо на сайте.">
+<meta name="theme-color" content="#05060f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300..900;1,300..900&amp;display=swap">
+<link rel="stylesheet" href="assets/vibe.css">
+<script src="assets/tailwind.js"></script><style>/*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial,
+    sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+    monospace;
+    --color-black: #000;
+    --color-white: #fff;
+    --spacing: 0.25rem;
+    --container-xl: 36rem;
+    --container-2xl: 42rem;
+    --container-3xl: 48rem;
+    --container-6xl: 72rem;
+    --text-xs: 0.75rem;
+    --text-xs--line-height: calc(1 / 0.75);
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-base: 1rem;
+    --text-base--line-height: calc(1.5 / 1);
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-xl: 1.25rem;
+    --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-4xl: 2.25rem;
+    --text-4xl--line-height: calc(2.5 / 2.25);
+    --text-5xl: 3rem;
+    --text-5xl--line-height: 1;
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
+    --text-7xl: 4.5rem;
+    --text-7xl--line-height: 1;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --font-weight-extrabold: 800;
+    --font-weight-black: 900;
+    --tracking-tight: -0.025em;
+    --tracking-wide: 0.025em;
+    --tracking-widest: 0.1em;
+    --leading-relaxed: 1.625;
+    --radius-lg: 0.5rem;
+    --radius-xl: 0.75rem;
+    --radius-2xl: 1rem;
+    --blur-lg: 16px;
+    --blur-xl: 24px;
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', 'Noto Sans', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji');
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring:where(:not(iframe)) {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type='button'], [type='reset'], [type='submit']), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden='until-found'])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .pointer-events-none {
+    pointer-events: none;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border-width: 0;
+  }
+  .absolute {
+    position: absolute;
+  }
+  .fixed {
+    position: fixed;
+  }
+  .relative {
+    position: relative;
+  }
+  .-inset-\[2px\] {
+    inset: calc(2px * -1);
+  }
+  .inset-0 {
+    inset: 0px;
+  }
+  .inset-x-0 {
+    inset-inline: 0px;
+  }
+  .top-0 {
+    top: 0px;
+  }
+  .bottom-0 {
+    bottom: 0px;
+  }
+  .z-40 {
+    z-index: 40;
+  }
+  .z-50 {
+    z-index: 50;
+  }
+  .mx-auto {
+    margin-inline: auto;
+  }
+  .mt-1 {
+    margin-top: var(--spacing);
+  }
+  .mt-1\.5 {
+    margin-top: calc(var(--spacing) * 1.5);
+  }
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
+  }
+  .mt-3 {
+    margin-top: calc(var(--spacing) * 3);
+  }
+  .mt-4 {
+    margin-top: calc(var(--spacing) * 4);
+  }
+  .mt-5 {
+    margin-top: calc(var(--spacing) * 5);
+  }
+  .mt-6 {
+    margin-top: calc(var(--spacing) * 6);
+  }
+  .mt-8 {
+    margin-top: calc(var(--spacing) * 8);
+  }
+  .mt-9 {
+    margin-top: calc(var(--spacing) * 9);
+  }
+  .mt-10 {
+    margin-top: calc(var(--spacing) * 10);
+  }
+  .mt-auto {
+    margin-top: auto;
+  }
+  .mr-3 {
+    margin-right: calc(var(--spacing) * 3);
+  }
+  .block {
+    display: block;
+  }
+  .flex {
+    display: flex;
+  }
+  .grid {
+    display: grid;
+  }
+  .hidden {
+    display: none;
+  }
+  .inline-flex {
+    display: inline-flex;
+  }
+  .h-2 {
+    height: calc(var(--spacing) * 2);
+  }
+  .h-3\.5 {
+    height: calc(var(--spacing) * 3.5);
+  }
+  .h-4 {
+    height: calc(var(--spacing) * 4);
+  }
+  .h-9 {
+    height: calc(var(--spacing) * 9);
+  }
+  .h-10 {
+    height: calc(var(--spacing) * 10);
+  }
+  .h-11 {
+    height: calc(var(--spacing) * 11);
+  }
+  .h-12 {
+    height: calc(var(--spacing) * 12);
+  }
+  .h-\[3px\] {
+    height: 3px;
+  }
+  .max-h-\[420px\] {
+    max-height: 420px;
+  }
+  .min-h-screen {
+    min-height: 100vh;
+  }
+  .w-0 {
+    width: 0px;
+  }
+  .w-2 {
+    width: calc(var(--spacing) * 2);
+  }
+  .w-9 {
+    width: calc(var(--spacing) * 9);
+  }
+  .w-10 {
+    width: calc(var(--spacing) * 10);
+  }
+  .w-11 {
+    width: calc(var(--spacing) * 11);
+  }
+  .w-12 {
+    width: calc(var(--spacing) * 12);
+  }
+  .w-14 {
+    width: calc(var(--spacing) * 14);
+  }
+  .w-20 {
+    width: calc(var(--spacing) * 20);
+  }
+  .w-full {
+    width: 100%;
+  }
+  .max-w-2xl {
+    max-width: var(--container-2xl);
+  }
+  .max-w-3xl {
+    max-width: var(--container-3xl);
+  }
+  .max-w-6xl {
+    max-width: var(--container-6xl);
+  }
+  .max-w-xl {
+    max-width: var(--container-xl);
+  }
+  .min-w-0 {
+    min-width: 0px;
+  }
+  .flex-1 {
+    flex: 1;
+  }
+  .shrink-0 {
+    flex-shrink: 0;
+  }
+  .flex-col {
+    flex-direction: column;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+  .place-items-center {
+    place-items: center;
+  }
+  .items-center {
+    align-items: center;
+  }
+  .items-end {
+    align-items: flex-end;
+  }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
+  }
+  .gap-2\.5 {
+    gap: calc(var(--spacing) * 2.5);
+  }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
+  .gap-5 {
+    gap: calc(var(--spacing) * 5);
+  }
+  .gap-6 {
+    gap: calc(var(--spacing) * 6);
+  }
+  .gap-7 {
+    gap: calc(var(--spacing) * 7);
+  }
+  .gap-10 {
+    gap: calc(var(--spacing) * 10);
+  }
+  .gap-12 {
+    gap: calc(var(--spacing) * 12);
+  }
+  .gap-\[2px\] {
+    gap: 2px;
+  }
+  .gap-\[3px\] {
+    gap: 3px;
+  }
+  :where(.space-y-4 > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(calc(var(--spacing) * 4) * var(--tw-space-y-reverse));
+    margin-block-end: calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-reverse)));
+  }
+  .truncate {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .overflow-hidden {
+    overflow: hidden;
+  }
+  .overflow-y-auto {
+    overflow-y: auto;
+  }
+  .rounded-2xl {
+    border-radius: var(--radius-2xl);
+  }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
+  }
+  .rounded-lg {
+    border-radius: var(--radius-lg);
+  }
+  .rounded-xl {
+    border-radius: var(--radius-xl);
+  }
+  .border {
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+  }
+  .border-t {
+    border-top-style: var(--tw-border-style);
+    border-top-width: 1px;
+  }
+  .border-b {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
+  .border-white\/5 {
+    border-color: color-mix(in srgb, #fff 5%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 5%, transparent);
+    }
+  }
+  .border-white\/10 {
+    border-color: color-mix(in srgb, #fff 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 10%, transparent);
+    }
+  }
+  .bg-\[\#0d1020\]\/90 {
+    background-color: color-mix(in oklab, #0d1020 90%, transparent);
+  }
+  .bg-\[\#05060f\]\/95 {
+    background-color: color-mix(in oklab, #05060f 95%, transparent);
+  }
+  .bg-\[var\(--pusk-accent-2\)\] {
+    background-color: var(--pusk-accent-2);
+  }
+  .bg-white {
+    background-color: var(--color-white);
+  }
+  .bg-white\/5 {
+    background-color: color-mix(in srgb, #fff 5%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 5%, transparent);
+    }
+  }
+  .bg-gradient-to-br {
+    --tw-gradient-position: to bottom right in oklab;
+    background-image: linear-gradient(var(--tw-gradient-stops));
+  }
+  .bg-gradient-to-r {
+    --tw-gradient-position: to right in oklab;
+    background-image: linear-gradient(var(--tw-gradient-stops));
+  }
+  .bg-\[radial-gradient\(120\%_90\%_at_50\%_0\%\,rgba\(5\,6\,15\,\.15\)\,rgba\(5\,6\,15\,\.85\)_70\%\)\] {
+    background-image: radial-gradient(120% 90% at 50% 0%,rgba(5,6,15,.15),rgba(5,6,15,.85) 70%);
+  }
+  .from-\[var\(--pusk-accent\)\] {
+    --tw-gradient-from: var(--pusk-accent);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .via-\[var\(--pusk-accent-2\)\] {
+    --tw-gradient-via: var(--pusk-accent-2);
+    --tw-gradient-via-stops: var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-via) var(--tw-gradient-via-position), var(--tw-gradient-to) var(--tw-gradient-to-position);
+    --tw-gradient-stops: var(--tw-gradient-via-stops);
+  }
+  .to-\[\#a78bfa\] {
+    --tw-gradient-to: #a78bfa;
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-\[var\(--pusk-accent-2\)\] {
+    --tw-gradient-to: var(--pusk-accent-2);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .object-cover {
+    object-fit: cover;
+  }
+  .p-5 {
+    padding: calc(var(--spacing) * 5);
+  }
+  .p-6 {
+    padding: calc(var(--spacing) * 6);
+  }
+  .p-7 {
+    padding: calc(var(--spacing) * 7);
+  }
+  .px-3 {
+    padding-inline: calc(var(--spacing) * 3);
+  }
+  .px-3\.5 {
+    padding-inline: calc(var(--spacing) * 3.5);
+  }
+  .px-4 {
+    padding-inline: calc(var(--spacing) * 4);
+  }
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
+  }
+  .px-6 {
+    padding-inline: calc(var(--spacing) * 6);
+  }
+  .px-7 {
+    padding-inline: calc(var(--spacing) * 7);
+  }
+  .py-1 {
+    padding-block: var(--spacing);
+  }
+  .py-1\.5 {
+    padding-block: calc(var(--spacing) * 1.5);
+  }
+  .py-2 {
+    padding-block: calc(var(--spacing) * 2);
+  }
+  .py-3 {
+    padding-block: calc(var(--spacing) * 3);
+  }
+  .py-3\.5 {
+    padding-block: calc(var(--spacing) * 3.5);
+  }
+  .py-4 {
+    padding-block: calc(var(--spacing) * 4);
+  }
+  .py-5 {
+    padding-block: calc(var(--spacing) * 5);
+  }
+  .py-6 {
+    padding-block: calc(var(--spacing) * 6);
+  }
+  .py-16 {
+    padding-block: calc(var(--spacing) * 16);
+  }
+  .pt-3 {
+    padding-top: calc(var(--spacing) * 3);
+  }
+  .pt-12 {
+    padding-top: calc(var(--spacing) * 12);
+  }
+  .pt-28 {
+    padding-top: calc(var(--spacing) * 28);
+  }
+  .pr-1 {
+    padding-right: var(--spacing);
+  }
+  .pb-16 {
+    padding-bottom: calc(var(--spacing) * 16);
+  }
+  .pb-32 {
+    padding-bottom: calc(var(--spacing) * 32);
+  }
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+  .text-2xl {
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
+  .text-3xl {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
+  }
+  .text-base {
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+  }
+  .text-lg {
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+  }
+  .text-sm {
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+  }
+  .text-xl {
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+  .text-xs {
+    font-size: var(--text-xs);
+    line-height: var(--tw-leading, var(--text-xs--line-height));
+  }
+  .text-\[2\.6rem\] {
+    font-size: 2.6rem;
+  }
+  .text-\[clamp\(2\.5rem\,13\.5vw\,6rem\)\] {
+    font-size: clamp(2.5rem, 13.5vw, 6rem);
+  }
+  .leading-\[0\.95\] {
+    --tw-leading: 0.95;
+    line-height: 0.95;
+  }
+  .leading-relaxed {
+    --tw-leading: var(--leading-relaxed);
+    line-height: var(--leading-relaxed);
+  }
+  .font-black {
+    --tw-font-weight: var(--font-weight-black);
+    font-weight: var(--font-weight-black);
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+  .font-extrabold {
+    --tw-font-weight: var(--font-weight-extrabold);
+    font-weight: var(--font-weight-extrabold);
+  }
+  .font-semibold {
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+  }
+  .tracking-\[0\.2em\] {
+    --tw-tracking: 0.2em;
+    letter-spacing: 0.2em;
+  }
+  .tracking-\[0\.16em\] {
+    --tw-tracking: 0.16em;
+    letter-spacing: 0.16em;
+  }
+  .tracking-tight {
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+  }
+  .tracking-wide {
+    --tw-tracking: var(--tracking-wide);
+    letter-spacing: var(--tracking-wide);
+  }
+  .tracking-widest {
+    --tw-tracking: var(--tracking-widest);
+    letter-spacing: var(--tracking-widest);
+  }
+  .text-\[\#05060f\] {
+    color: #05060f;
+  }
+  .text-\[var\(--pusk-accent-2\)\] {
+    color: var(--pusk-accent-2);
+  }
+  .text-\[var\(--pusk-muted\)\] {
+    color: var(--pusk-muted);
+  }
+  .text-white {
+    color: var(--color-white);
+  }
+  .uppercase {
+    text-transform: uppercase;
+  }
+  .tabular-nums {
+    --tw-numeric-spacing: tabular-nums;
+    font-variant-numeric: var(--tw-ordinal,) var(--tw-slashed-zero,) var(--tw-numeric-figure,) var(--tw-numeric-spacing,) var(--tw-numeric-fraction,);
+  }
+  .antialiased {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .opacity-70 {
+    opacity: 70%;
+  }
+  .shadow-2xl {
+    --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .blur-lg {
+    --tw-blur: blur(var(--blur-lg));
+    filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+  }
+  .transition {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-\[width\] {
+    transition-property: width;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-all {
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .duration-300 {
+    --tw-duration: 300ms;
+    transition-duration: 300ms;
+  }
+  @media (hover: hover) {
+    .group-hover\:translate-x-1:is(:where(.group):hover *) {
+      --tw-translate-x: var(--spacing);
+      translate: var(--tw-translate-x) var(--tw-translate-y);
+    }
+    .group-hover\:opacity-100:is(:where(.group):hover *) {
+      opacity: 100%;
+    }
+    .group-hover\:blur-xl:is(:where(.group):hover *) {
+      --tw-blur: blur(var(--blur-xl));
+      filter: var(--tw-blur,) var(--tw-brightness,) var(--tw-contrast,) var(--tw-grayscale,) var(--tw-hue-rotate,) var(--tw-invert,) var(--tw-saturate,) var(--tw-sepia,) var(--tw-drop-shadow,);
+    }
+    .hover\:border-\[var\(--pusk-accent\)\]:hover {
+      border-color: var(--pusk-accent);
+    }
+    .hover\:bg-\[\#141936\]\/90:hover {
+      background-color: color-mix(in oklab, #141936 90%, transparent);
+    }
+    .hover\:bg-\[var\(--pusk-accent-2\)\]:hover {
+      background-color: var(--pusk-accent-2);
+    }
+    .hover\:bg-white\/5:hover {
+      background-color: color-mix(in srgb, #fff 5%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:bg-white\/5:hover {
+        background-color: color-mix(in oklab, var(--color-white) 5%, transparent);
+      }
+    }
+    .hover\:bg-white\/10:hover {
+      background-color: color-mix(in srgb, #fff 10%, transparent);
+    }
+    @supports (color: color-mix(in lab, red, red)) {
+      .hover\:bg-white\/10:hover {
+        background-color: color-mix(in oklab, var(--color-white) 10%, transparent);
+      }
+    }
+    .hover\:text-white:hover {
+      color: var(--color-white);
+    }
+    .hover\:opacity-90:hover {
+      opacity: 90%;
+    }
+  }
+  .focus\:not-sr-only:focus {
+    position: static;
+    width: auto;
+    height: auto;
+    padding: 0;
+    margin: 0;
+    overflow: visible;
+    clip-path: none;
+    white-space: normal;
+  }
+  .focus\:absolute:focus {
+    position: absolute;
+  }
+  .focus\:top-4:focus {
+    top: calc(var(--spacing) * 4);
+  }
+  .focus\:left-4:focus {
+    left: calc(var(--spacing) * 4);
+  }
+  .focus\:z-50:focus {
+    z-index: 50;
+  }
+  .focus\:rounded-lg:focus {
+    border-radius: var(--radius-lg);
+  }
+  .focus\:bg-white:focus {
+    background-color: var(--color-white);
+  }
+  .focus\:px-4:focus {
+    padding-inline: calc(var(--spacing) * 4);
+  }
+  .focus\:py-2:focus {
+    padding-block: calc(var(--spacing) * 2);
+  }
+  .focus\:text-black:focus {
+    color: var(--color-black);
+  }
+  @media (width >= 40rem) {
+    .sm\:block {
+      display: block;
+    }
+    .sm\:flex {
+      display: flex;
+    }
+    .sm\:inline-block {
+      display: inline-block;
+    }
+    .sm\:h-14 {
+      height: calc(var(--spacing) * 14);
+    }
+    .sm\:max-h-\[560px\] {
+      max-height: 560px;
+    }
+    .sm\:w-14 {
+      width: calc(var(--spacing) * 14);
+    }
+    .sm\:w-32 {
+      width: calc(var(--spacing) * 32);
+    }
+    .sm\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .sm\:grid-cols-3 {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .sm\:flex-row {
+      flex-direction: row;
+    }
+    .sm\:items-center {
+      align-items: center;
+    }
+    .sm\:justify-between {
+      justify-content: space-between;
+    }
+    .sm\:gap-5 {
+      gap: calc(var(--spacing) * 5);
+    }
+    .sm\:p-7 {
+      padding: calc(var(--spacing) * 7);
+    }
+    .sm\:p-12 {
+      padding: calc(var(--spacing) * 12);
+    }
+    .sm\:px-5 {
+      padding-inline: calc(var(--spacing) * 5);
+    }
+    .sm\:py-4 {
+      padding-block: calc(var(--spacing) * 4);
+    }
+    .sm\:py-24 {
+      padding-block: calc(var(--spacing) * 24);
+    }
+    .sm\:pt-36 {
+      padding-top: calc(var(--spacing) * 36);
+    }
+    .sm\:pb-24 {
+      padding-bottom: calc(var(--spacing) * 24);
+    }
+    .sm\:text-3xl {
+      font-size: var(--text-3xl);
+      line-height: var(--tw-leading, var(--text-3xl--line-height));
+    }
+    .sm\:text-4xl {
+      font-size: var(--text-4xl);
+      line-height: var(--tw-leading, var(--text-4xl--line-height));
+    }
+    .sm\:text-5xl {
+      font-size: var(--text-5xl);
+      line-height: var(--tw-leading, var(--text-5xl--line-height));
+    }
+    .sm\:text-6xl {
+      font-size: var(--text-6xl);
+      line-height: var(--tw-leading, var(--text-6xl--line-height));
+    }
+    .sm\:text-base {
+      font-size: var(--text-base);
+      line-height: var(--tw-leading, var(--text-base--line-height));
+    }
+    .sm\:text-lg {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+    .sm\:text-sm {
+      font-size: var(--text-sm);
+      line-height: var(--tw-leading, var(--text-sm--line-height));
+    }
+  }
+  @media (width >= 48rem) {
+    .md\:flex {
+      display: flex;
+    }
+    .md\:hidden {
+      display: none;
+    }
+    .md\:grid-cols-2 {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (width >= 64rem) {
+    .lg\:w-\[22rem\] {
+      width: 22rem;
+    }
+    .lg\:grid-cols-\[1\.1fr_1fr\] {
+      grid-template-columns: 1.1fr 1fr;
+    }
+    .lg\:flex-row {
+      flex-direction: row;
+    }
+    .lg\:items-center {
+      align-items: center;
+    }
+    .lg\:items-start {
+      align-items: flex-start;
+    }
+    .lg\:justify-between {
+      justify-content: space-between;
+    }
+    .lg\:gap-16 {
+      gap: calc(var(--spacing) * 16);
+    }
+    .lg\:text-7xl {
+      font-size: var(--text-7xl);
+      line-height: var(--tw-leading, var(--text-7xl--line-height));
+    }
+  }
+}
+.tl-cursor {
+  display: inline-block;
+  width: 3px;
+  height: .9em;
+  margin-left: 4px;
+  background: var(--pusk-accent-2);
+  animation: tl-blink .8s ease-in-out infinite alternate;
+}
+@keyframes tl-blink {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: .25;
+  }
+}
+.tl-word-wrap {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  padding-right: 4px;
+}
+.tl-word-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, transparent, rgba(124, 92, 255, .12), rgba(34, 211, 238, .35));
+}
+.tl-word {
+  position: relative;
+  display: inline-block;
+  background: linear-gradient(90deg, #a78bfa, #22d3ee);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+@keyframes wf-pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: .45;
+    transform: scale(.75);
+  }
+}
+.wf-dot {
+  animation: wf-pulse 1.6s ease-in-out infinite;
+}
+@keyframes wf-eq {
+  0%, 100% {
+    transform: scaleY(.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+.wf-eq span {
+  display: block;
+  width: 3px;
+  height: 100%;
+  background: currentColor;
+  transform-origin: bottom;
+  animation: wf-eq .9s ease-in-out infinite;
+}
+.wf-eq span:nth-child(2) {
+  animation-delay: .18s;
+}
+.wf-eq span:nth-child(3) {
+  animation-delay: .36s;
+}
+[data-play-toggle]:not(.is-playing) .wf-eq {
+  display: none;
+}
+#wf-bar {
+  background: #0d1020;
+}
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--pusk-accent), var(--pusk-accent-2));
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--pusk-accent);
+  cursor: pointer;
+}
+input[type="range"]::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--pusk-accent);
+  cursor: pointer;
+}
+.chart-list {
+  display: flex;
+  flex-direction: column;
+}
+#wf-new.chart-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 16px;
+  max-width: 620px;
+  margin-inline: auto;
+}
+@media (min-width: 1000px) {
+  #wf-new.chart-list {
+    gap: 24px 20px;
+    max-width: 680px;
+  }
+}
+#wf-new .chart-row {
+  display: block;
+  padding: 0;
+  border-bottom: 0;
+}
+#wf-new .chart-cover {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
+}
+#wf-new .chart-text {
+  margin-top: 10px;
+}
+#wf-new .chart-title {
+  font-size: 14px;
+  line-height: 1.3;
+  white-space: normal;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+#wf-new .chart-artist {
+  margin-top: 3px;
+  font-size: 12.5px;
+}
+#wf-new .chart-side {
+  margin-top: 8px;
+  justify-content: space-between;
+}
+main {
+  display: flex;
+  flex-direction: column;
+}
+.chart-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 4px;
+  border-bottom: 1px solid rgba(255,255,255,.06);
+}
+.chart-row:last-child {
+  border-bottom: 0;
+}
+.chart-rank {
+  flex: 0 0 46px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.chart-num {
+  font-size: 26px;
+  font-weight: 900;
+  line-height: 1;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+.chart-cover {
+  position: relative;
+  flex: 0 0 56px;
+  width: 56px;
+  height: 56px;
+  border-radius: 8px;
+  overflow: hidden;
+  display: block;
+}
+.chart-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.chart-cover--empty {
+  cursor: default;
+}
+.chart-play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: rgba(5,6,15,.5);
+  opacity: 0;
+  transition: opacity .2s ease;
+}
+.chart-cover:hover .chart-play, .chart-cover:focus-visible .chart-play, .chart-cover.is-playing .chart-play {
+  opacity: 1;
+}
+.chart-cover.is-playing {
+  outline: 2px solid var(--pusk-accent);
+  outline-offset: 1px;
+}
+.chart-text {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+.chart-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chart-artist {
+  margin-top: 2px;
+  font-size: 13px;
+  color: var(--pusk-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.chart-side {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.chart-btn {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(255,255,255,.12);
+  color: #fff;
+  transition: background .2s ease;
+}
+.chart-btn:hover {
+  background: rgba(255,255,255,.08);
+}
+.chart-time {
+  font-size: 13px;
+  color: var(--pusk-muted);
+  font-variant-numeric: tabular-nums;
+}
+.chart-time--off {
+  opacity: .5;
+}
+.track-move {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+.track-move--up {
+  color: #34d399;
+}
+.track-move--down {
+  color: #f87171;
+}
+.track-move--new {
+  background: #ffed4a;
+  color: #0b0d1a;
+  border-radius: 6px;
+  padding: 1px 5px;
+  letter-spacing: .04em;
+}
+@media (max-width: 479px) {
+  .chart-row {
+    gap: 10px;
+  }
+  .chart-rank {
+    flex-basis: 34px;
+  }
+  .chart-num {
+    font-size: 21px;
+  }
+  .chart-cover {
+    flex-basis: 48px;
+    width: 48px;
+    height: 48px;
+  }
+  .chart-title {
+    font-size: 14px;
+  }
+  .chart-side {
+    gap: 6px;
+  }
+  .chart-time {
+    display: none;
+  }
+}
+html {
+  scroll-behavior: smooth;
+}
+@media (max-width: 639px) {
+  input[data-volume] {
+    width: 68px;
+  }
+  [data-stop-preview] {
+    display: none;
+  }
+  #wf-bar[data-mode="preview"] [data-stop-preview] {
+    display: grid;
+  }
+}
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+  overflow-x: clip;
+}
+#chart > ol > li, #wf-chart > li {
+  content-visibility: auto;
+  contain-intrinsic-size: 320px;
+}
+#about img, #chart img {
+  content-visibility: auto;
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ordinal {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-slashed-zero {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-figure {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-spacing {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-numeric-fraction {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-drop-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-drop-shadow-size {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-space-y-reverse: 0;
+      --tw-border-style: solid;
+      --tw-gradient-position: initial;
+      --tw-gradient-from: #0000;
+      --tw-gradient-via: #0000;
+      --tw-gradient-to: #0000;
+      --tw-gradient-stops: initial;
+      --tw-gradient-via-stops: initial;
+      --tw-gradient-from-position: 0%;
+      --tw-gradient-via-position: 50%;
+      --tw-gradient-to-position: 100%;
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-ordinal: initial;
+      --tw-slashed-zero: initial;
+      --tw-numeric-figure: initial;
+      --tw-numeric-spacing: initial;
+      --tw-numeric-fraction: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-blur: initial;
+      --tw-brightness: initial;
+      --tw-contrast: initial;
+      --tw-grayscale: initial;
+      --tw-hue-rotate: initial;
+      --tw-invert: initial;
+      --tw-opacity: initial;
+      --tw-saturate: initial;
+      --tw-sepia: initial;
+      --tw-drop-shadow: initial;
+      --tw-drop-shadow-color: initial;
+      --tw-drop-shadow-alpha: 100%;
+      --tw-drop-shadow-size: initial;
+      --tw-duration: initial;
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+    }
+  }
+}
+</style>
+<style type="text/tailwindcss">
+  @theme inline {
+    --color-background: var(--pusk-bg);
+    --color-foreground: var(--pusk-fg);
+    --color-muted: var(--pusk-surface);
+    --color-muted-foreground: var(--pusk-muted);
+    --color-surface: var(--pusk-surface);
+    --color-brand: var(--pusk-accent);
+    --color-brand-2: var(--pusk-accent-2);
+    --font-display: var(--pusk-font-display);
+    --font-body: var(--pusk-font-body);
+  }
+
+  /* Перебирающееся слово в первом экране — на базе блока Text Loop */
+  .tl-cursor {
+    display: inline-block; width: 3px; height: .9em; margin-left: 4px;
+    background: var(--pusk-accent-2); animation: tl-blink .8s ease-in-out infinite alternate;
+  }
+  @keyframes tl-blink { from { opacity: 1; } to { opacity: .25; } }
+  .tl-word-wrap { position: relative; display: inline-block; overflow: hidden; white-space: nowrap; padding-right: 4px; }
+  .tl-word-wrap::before {
+    content: ""; position: absolute; inset: 0;
+    background: linear-gradient(to right, transparent, rgba(124, 92, 255, .12), rgba(34, 211, 238, .35));
+  }
+  .tl-word {
+    position: relative; display: inline-block;
+    background: linear-gradient(90deg, #a78bfa, #22d3ee);
+    background-clip: text; -webkit-background-clip: text; color: transparent;
+  }
+
+  /* Живая точка «в эфире» */
+  @keyframes wf-pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: .45; transform: scale(.75); }
+  }
+  .wf-dot { animation: wf-pulse 1.6s ease-in-out infinite; }
+
+  /* Полоски-эквалайзер рядом с кнопкой эфира */
+  @keyframes wf-eq { 0%, 100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+  .wf-eq span { display: block; width: 3px; height: 100%; background: currentColor; transform-origin: bottom; animation: wf-eq .9s ease-in-out infinite; }
+  .wf-eq span:nth-child(2) { animation-delay: .18s; }
+  .wf-eq span:nth-child(3) { animation-delay: .36s; }
+  [data-play-toggle]:not(.is-playing) .wf-eq { display: none; }
+
+  /* Нижняя панель */
+  #wf-bar { background: #0d1020; }
+  input[type="range"] {
+    -webkit-appearance: none; appearance: none; height: 4px; border-radius: 999px;
+    background: linear-gradient(90deg, var(--pusk-accent), var(--pusk-accent-2));
+  }
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none; appearance: none; width: 14px; height: 14px; border-radius: 50%;
+    background: #fff; border: 2px solid var(--pusk-accent); cursor: pointer;
+  }
+  input[type="range"]::-moz-range-thumb {
+    width: 14px; height: 14px; border-radius: 50%; background: #fff; border: 2px solid var(--pusk-accent); cursor: pointer;
+  }
+  /* Чарт: одна колонка, как в чарте радиостанции */
+  .chart-list { display: flex; flex-direction: column; }
+  /* Новинки: карточки, как в приложении, — обложка сверху, под ней название и исполнитель;
+     по две карточки в ряд на любой ширине */
+  #wf-new.chart-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 16px; max-width: 620px; margin-inline: auto; }
+  @media (min-width: 1000px) { #wf-new.chart-list { gap: 24px 20px; max-width: 680px; } }
+  #wf-new .chart-row { display: block; padding: 0; border-bottom: 0; }
+  #wf-new .chart-cover { width: 100%; height: auto; aspect-ratio: 1 / 1; border-radius: 14px; }
+  #wf-new .chart-text { margin-top: 10px; }
+  #wf-new .chart-title { font-size: 14px; line-height: 1.3; white-space: normal;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  #wf-new .chart-artist { margin-top: 3px; font-size: 12.5px; }
+  #wf-new .chart-side { margin-top: 8px; justify-content: space-between; }
+  /* Порядок секций: «Новинки» сразу под первым экраном, разметка остаётся на месте */
+  main { display: flex; flex-direction: column; }
+  .chart-row { display: flex; align-items: center; gap: 14px; padding: 12px 4px; border-bottom: 1px solid rgba(255,255,255,.06); }
+  .chart-row:last-child { border-bottom: 0; }
+  .chart-rank { flex: 0 0 46px; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+  .chart-num { font-size: 26px; font-weight: 900; line-height: 1; color: #fff; font-variant-numeric: tabular-nums; }
+  .chart-cover { position: relative; flex: 0 0 56px; width: 56px; height: 56px; border-radius: 8px; overflow: hidden; display: block; }
+  .chart-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .chart-cover--empty { cursor: default; }
+  .chart-play { position: absolute; inset: 0; display: grid; place-items: center; color: #fff;
+    background: rgba(5,6,15,.5); opacity: 0; transition: opacity .2s ease; }
+  .chart-cover:hover .chart-play, .chart-cover:focus-visible .chart-play, .chart-cover.is-playing .chart-play { opacity: 1; }
+  .chart-cover.is-playing { outline: 2px solid var(--pusk-accent); outline-offset: 1px; }
+  .chart-text { min-width: 0; flex: 1 1 auto; }
+  .chart-title { font-size: 15px; font-weight: 700; color: #fff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .chart-artist { margin-top: 2px; font-size: 13px; color: var(--pusk-muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .chart-side { flex: 0 0 auto; display: flex; align-items: center; gap: 10px; }
+  .chart-btn { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.12); color: #fff; transition: background .2s ease; }
+  .chart-btn:hover { background: rgba(255,255,255,.08); }
+  .chart-time { font-size: 13px; color: var(--pusk-muted); font-variant-numeric: tabular-nums; }
+  .chart-time--off { opacity: .5; }
+  .track-move { display: inline-flex; align-items: center; gap: 2px; font-size: 11px; font-weight: 800; line-height: 1.2; }
+  .track-move--up { color: #34d399; }
+  .track-move--down { color: #f87171; }
+  .track-move--new { background: #ffed4a; color: #0b0d1a; border-radius: 6px; padding: 1px 5px; letter-spacing: .04em; }
+  @media (max-width: 479px) {
+    .chart-row { gap: 10px; }
+    .chart-rank { flex-basis: 34px; }
+    .chart-num { font-size: 21px; }
+    .chart-cover { flex-basis: 48px; width: 48px; height: 48px; }
+    .chart-title { font-size: 14px; }
+    .chart-side { gap: 6px; }
+    /* на телефоне название важнее пометки [0:30] */
+    .chart-time { display: none; }
+  }
+
+  html { scroll-behavior: smooth; }
+
+  /* Мобильная нижняя панель: узкие экраны не должны терять название трека */
+  @media (max-width: 639px) {
+    input[data-volume] { width: 68px; }
+    [data-stop-preview] { display: none; }
+    #wf-bar[data-mode="preview"] [data-stop-preview] { display: grid; }
+  }
+
+  /* Ничего не выезжает за края экрана */
+  html, body { max-width: 100%; overflow-x: hidden; overflow-x: clip; }
+
+  /* Тяжёлые для отрисовки места: не перерисовываем то, что за пределами экрана */
+  #chart > ol > li, #wf-chart > li {
+    content-visibility: auto;
+    contain-intrinsic-size: 320px;
+  }
+  #about img, #chart img { content-visibility: auto; }
+</style>
+</head>
+<body class="min-h-screen antialiased">
+<a href="#efir" class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-black">Перейти к эфиру</a>
+
+<header class="fixed inset-x-0 top-0 z-40 border-b border-white/5 bg-[#05060f]/95">
+  <div class="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3">
+    <a href="index.html" class="flex items-center gap-2.5">
+      <span class="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-[var(--pusk-accent)] to-[var(--pusk-accent-2)] text-base font-black text-[#05060f]">W</span>
+      <span class="text-lg font-extrabold tracking-tight">Wave FM</span>
+    </a>
+    <nav class="hidden items-center gap-7 text-sm text-[var(--pusk-muted)] md:flex">
+      <a class="transition hover:text-white" href="#efir">Эфир</a>
+      <a class="transition hover:text-white" href="#about">О станции</a>
+      <a class="transition hover:text-white" href="#playlist">Что играло</a>
+      <a class="transition hover:text-white" href="#podcasts">Подкасты</a>
+      <a class="transition hover:text-white" href="#chart">Чарт</a>
+      <a class="transition hover:text-white" href="#new">Новинки</a>
+      <a class="transition hover:text-white" href="#partners">Партнёры</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <button type="button" data-play-toggle="" class="hidden items-center gap-2 rounded-full bg-white px-4 py-2 text-sm font-bold text-[#05060f] transition hover:bg-[var(--pusk-accent-2)] sm:flex is-playing" aria-pressed="true">
+        <span class="wf-eq flex h-3.5 items-end gap-[2px]"><span></span><span></span><span></span></span>
+        <span data-play-label="">Пауза</span>
+      </button>
+      <button type="button" id="wf-burger" class="grid h-11 w-11 place-items-center rounded-xl border border-white/10 md:hidden" aria-label="Меню">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      </button>
+    </div>
+  </div>
+  <div id="wf-menu" class="hidden border-t border-white/5 px-5 py-3 md:hidden">
+    <nav class="flex flex-col gap-3 text-sm">
+      <a href="#efir">Эфир</a>
+      <a href="#about">О станции</a>
+      <a href="#playlist">Что играло</a>
+      <a href="#podcasts">Подкасты</a>
+      <a href="#chart">Чарт</a>
+      <a href="#new">Новинки</a>
+      <a href="#partners">Партнёры</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- 1. Первый экран -->
+  <section id="efir" style="order:-2" class="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24">
+    <canvas id="shader-canvas" class="absolute inset-0" style="display:block;width:100%;height:100%;" width="1364" height="476"></canvas>
+    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(120%_90%_at_50%_0%,rgba(5,6,15,.15),rgba(5,6,15,.85)_70%)]"></div>
+    <div class="relative mx-auto max-w-6xl px-5">
+      <span class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-[var(--pusk-muted)]">
+        <span class="wf-dot h-2 w-2 rounded-full bg-[var(--pusk-accent-2)]"></span>
+        Онлайн-радиостанция · круглосуточный эфир
+      </span>
+      <h1 class="mt-6 text-[clamp(2.5rem,13.5vw,6rem)] font-black leading-[0.95]">WAVE <span class="text-gradient">FM</span></h1>
+      <p class="mt-5 flex flex-wrap items-center text-2xl font-semibold tracking-tight sm:text-3xl">
+        <span class="mr-3">Твоя волна:</span>
+        <span class="relative flex items-center">
+          <span class="tl-word-wrap"><span class="tl-word" id="tl-word">эфир 24/7</span></span>
+          <span class="tl-cursor"></span>
+        </span>
+      </p>
+      <p class="mt-6 max-w-2xl text-base leading-relaxed text-[var(--pusk-muted)] sm:text-lg">
+        Прямой эфир играет прямо в этой странице: нажмите «Слушать эфир» — и волна пойдёт из нижней панели, откуда видно название композиции и можно настроить громкость. Никаких приложений, регистрации и переходов.
+      </p>
+
+      <div class="mt-9 flex flex-wrap items-center gap-4">
+        <div class="group relative">
+          <div class="absolute -inset-[2px] rounded-2xl bg-gradient-to-r from-[var(--pusk-accent)] via-[var(--pusk-accent-2)] to-[#a78bfa] opacity-70 blur-lg transition-all group-hover:opacity-100 group-hover:blur-xl"></div>
+          <button type="button" data-play-toggle="" class="relative flex items-center gap-3 rounded-2xl border border-white/10 bg-[#0d1020]/90 px-7 py-4 text-base font-bold text-white shadow-2xl transition hover:bg-[#141936]/90 is-playing" aria-pressed="true">
+            <span class="wf-eq flex h-4 items-end gap-[3px] text-[var(--pusk-accent-2)]"><span></span><span></span><span></span></span>
+            <span data-play-label="">Пауза</span>
+          </button>
+        </div>
+        <a href="#playlist" class="rounded-2xl border border-white/10 bg-white/5 px-6 py-4 text-sm font-semibold text-white transition hover:bg-white/10">Что играло в эфире</a>
+        <a href="#chart" class="rounded-2xl border border-white/10 bg-white/5 px-6 py-4 text-sm font-semibold text-white transition hover:bg-white/10">Чарт станции</a>
+      </div>
+
+      <div class="mt-10 grid max-w-3xl gap-4 sm:grid-cols-3">
+        <div class="card px-5 py-4">
+          <p class="text-xs uppercase tracking-widest text-[var(--pusk-muted)]">Сейчас в эфире</p>
+          <p class="mt-1.5 text-sm font-semibold" data-now-song=""> — <span class="text-gradient">Wave TOP 40</span></p>
+        </div>
+        <div class="card px-5 py-4">
+          <p class="text-xs uppercase tracking-widest text-[var(--pusk-muted)]">Дальше</p>
+          <p class="mt-1.5 text-sm font-semibold" data-next-song="">Wave FM New Jingle</p>
+        </div>
+        <div class="card px-5 py-4">
+          <p class="text-xs uppercase tracking-widest text-[var(--pusk-muted)]">Слушателей онлайн</p>
+          <p class="mt-1.5 text-sm font-semibold" data-listeners="">2</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. О станции -->
+  <section id="about" class="border-t border-white/5 py-16 sm:py-24">
+    <div class="mx-auto max-w-6xl px-5">
+      <div class="grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:items-start">
+        <div class="reveal">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-[var(--pusk-accent-2)]">О станции</p>
+          <h2 class="mt-3 text-3xl font-extrabold sm:text-5xl">Ваша волна современной музыки</h2>
+          <p class="mt-5 text-base leading-relaxed text-[var(--pusk-muted)] sm:text-lg">
+            Wave FM — онлайн-радиостанция в формате pop. В эфире круглосуточно звучат актуальные хиты, танцевальные новинки и свежие релизы российских и зарубежных исполнителей. Слушать можно прямо на этом сайте: без установки приложений, без регистрации и без переходов на другие страницы.
+          </p>
+          <p class="mt-4 text-base leading-relaxed text-[var(--pusk-muted)]">
+            Чарт станции обновляется каждую неделю и состоит из 40 композиций — он идёт в блоке ниже. История эфира показывает, что играло в последние часы, а под обложкой каждого трека чарта спрятано 30-секундное превью: можно послушать прямо здесь.
+          </p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <button type="button" data-play-toggle="" class="rounded-2xl bg-gradient-to-r from-[var(--pusk-accent)] to-[var(--pusk-accent-2)] px-6 py-3.5 text-sm font-bold text-[#05060f] transition hover:opacity-90 is-playing" aria-pressed="true">
+              <span data-play-label="">Пауза</span>
+            </button>
+            <a href="https://online.radiohub.ru/wave-fm-russia" target="_blank" rel="noopener" class="rounded-2xl border border-white/10 px-6 py-3.5 text-sm font-semibold transition hover:bg-white/5">Wave FM на RadioHub</a>
+          </div>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="card reveal p-6">
+            <p class="text-3xl font-black text-gradient">24/7</p>
+            <p class="mt-2 text-sm font-semibold">Эфир без остановок</p>
+            <p class="mt-1 text-sm text-[var(--pusk-muted)]">Музыка звучит круглые сутки.</p>
+          </div>
+          <div class="card reveal p-6">
+            <p class="text-3xl font-black text-gradient">Pop</p>
+            <p class="mt-2 text-sm font-semibold">Формат эфира</p>
+            <p class="mt-1 text-sm text-[var(--pusk-muted)]">Поп-музыка и танцевальные новинки.</p>
+          </div>
+          <div class="card reveal p-6">
+            <p class="text-3xl font-black text-gradient">40</p>
+            <p class="mt-2 text-sm font-semibold">Треков в чарте</p>
+            <p class="mt-1 text-sm text-[var(--pusk-muted)]">Актуальный чарт станции.</p>
+          </div>
+          <div class="card reveal p-6">
+            <p class="text-3xl font-black text-gradient">1</p>
+            <p class="mt-2 text-sm font-semibold">Клик до эфира</p>
+            <p class="mt-1 text-sm text-[var(--pusk-muted)]">Плеер живёт в нижней панели сайта.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Что играло в эфире -->
+  <section id="playlist" class="border-t border-white/5 py-16 sm:py-24">
+    <div class="mx-auto max-w-6xl px-5">
+      <div class="reveal flex flex-wrap items-end justify-between gap-6">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-[var(--pusk-accent-2)]">Плейлист</p>
+          <h2 class="mt-3 text-3xl font-extrabold sm:text-5xl">Что играло в эфире</h2>
+          <p class="mt-4 max-w-2xl text-sm text-[var(--pusk-muted)] sm:text-base">
+            Список приходит напрямую от станции: время и название композиции. Пока страница открыта, он пополняется сам и держит последние 100 треков — без пропусков и пустых мест. Как только трек вытесняется сотым, он уходит из списка.
+          </p>
+        </div>
+        <div class="card px-5 py-4 text-sm">
+          <p class="text-xs uppercase tracking-widest text-[var(--pusk-muted)]">Треков в списке</p>
+          <p class="mt-1 text-xl font-bold" id="wf-history-count">27</p>
+        </div>
+      </div>
+
+      <div class="reveal mt-9">
+        <div class="card min-w-0 p-5 sm:p-7">
+          <ul id="wf-history-list" class="max-h-[420px] overflow-y-auto pr-1 sm:max-h-[560px]"><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="14:00">14:00</time><span class="h-11 w-11 shrink-0 rounded-lg bg-white/5 border border-white/10"></span><span class="min-w-0"><span class="block truncate font-semibold">Wave TOP 40</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Wave FM</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:58">13:58</time><span class="h-11 w-11 shrink-0 rounded-lg bg-white/5 border border-white/10"></span><span class="min-w-0"><span class="block truncate font-semibold">Just The Way You Are</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Milky Mall Grab</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:55">13:55</time><img src="https://myradio24.com/covers/0feee0f551067a48.jpg" alt="Обложка: This Kind Of Love" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">This Kind Of Love</span><span class="block truncate text-sm text-[var(--pusk-muted)]">The Future X</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:50">13:50</time><img src="https://myradio24.com/covers/31d3a9a0062a6853.jpg" alt="Обложка: Papaoutai" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Papaoutai</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Stromae</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:47">13:47</time><span class="h-11 w-11 shrink-0 rounded-lg bg-white/5 border border-white/10"></span><span class="min-w-0"><span class="block truncate font-semibold">С неба</span><span class="block truncate text-sm text-[var(--pusk-muted)]">ELMAN/TRIDA</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:44">13:44</time><span class="h-11 w-11 shrink-0 rounded-lg bg-white/5 border border-white/10"></span><span class="min-w-0"><span class="block truncate font-semibold">Моя Любовь 18</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Dj Smash</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:40">13:40</time><span class="h-11 w-11 shrink-0 rounded-lg bg-white/5 border border-white/10"></span><span class="min-w-0"><span class="block truncate font-semibold">Фонари</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Асия/Zvonkiy</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:37">13:37</time><img src="https://myradio24.com/covers/cfe01dc79a7e9d9b.jpg" alt="Обложка: Повело" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Повело</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Anna Asti</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:33">13:33</time><img src="https://myradio24.com/covers/4da5323d0a26d09d.jpg" alt="Обложка: Dai Dai" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Dai Dai</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Shakira &amp; Burna Boy</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:30">13:30</time><span class="h-11 w-11 shrink-0 rounded-lg bg-white/5 border border-white/10"></span><span class="min-w-0"><span class="block truncate font-semibold">Лампочки</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Артик и Асти</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:28">13:28</time><img src="https://myradio24.com/artists/9020f7fba50a98da.jpg" alt="Обложка: Италия" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Италия</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Konfuz</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:25">13:25</time><span class="h-11 w-11 shrink-0 rounded-lg bg-white/5 border border-white/10"></span><span class="min-w-0"><span class="block truncate font-semibold">Не Бойся</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Rakhim Nyusha</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:22">13:22</time><img src="https://myradio24.com/artists/1c369e22aa13d240.jpg" alt="Обложка: Shades Of Blue" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Shades Of Blue</span><span class="block truncate text-sm text-[var(--pusk-muted)]">John Summit &amp; Devault &amp; Julia Church</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:18">13:18</time><img src="https://myradio24.com/covers/3cefc66a11defc1b.jpg" alt="Обложка: Safe And Sound" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Safe And Sound</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Capital Cities</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:15">13:15</time><img src="https://myradio24.com/artists/766b5184cafae1f7.jpg" alt="Обложка: О Тебе Думаю" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">О Тебе Думаю</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Градусы</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:11">13:11</time><img src="https://myradio24.com/covers/7e509ae845958a63.jpg" alt="Обложка: Настоящие" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Настоящие</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Mary Gu</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:07">13:07</time><img src="https://myradio24.com/covers/fc49e4e34018e43c.jpg" alt="Обложка: Angels" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Angels</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Morandi</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="13:03">13:03</time><img src="https://myradio24.com/artists/57f6b82f4e162603.jpg" alt="Обложка: Рассвет" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Рассвет</span><span class="block truncate text-sm text-[var(--pusk-muted)]">NЮ</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="12:59">12:59</time><img src="https://myradio24.com/artists/cacca71c32d377d6.jpg" alt="Обложка: Dive Into The Ocean" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Dive Into The Ocean</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Alok, Zeeba &amp; Portugal. The Man</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="12:56">12:56</time><img src="https://myradio24.com/covers/9065ae3e947bdc91.jpg" alt="Обложка: Blinding Lights" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Blinding Lights</span><span class="block truncate text-sm text-[var(--pusk-muted)]">The Weeknd</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="12:52">12:52</time><img src="https://myradio24.com/covers/55f79433f90b5e65.jpg" alt="Обложка: Training Season" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Training Season</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Dua Lipa</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="12:48">12:48</time><img src="https://myradio24.com/covers/8f0f908a9549cdbb.jpg" alt="Обложка: Смотри" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Смотри</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Полина Гагарина</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="12:45">12:45</time><span class="h-11 w-11 shrink-0 rounded-lg bg-white/5 border border-white/10"></span><span class="min-w-0"><span class="block truncate font-semibold">Сильная</span><span class="block truncate text-sm text-[var(--pusk-muted)]">IOWA &amp; Минаева</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="12:42">12:42</time><img src="https://myradio24.com/covers/04b521104dfa87aa.jpg" alt="Обложка: Феникс" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Феникс</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Bearwolf</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="12:39">12:39</time><img src="https://myradio24.com/covers/8a4bcb6deb11073d.jpg" alt="Обложка: Если бы я мог" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Если бы я мог</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Сергей Лазарев</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="12:35">12:35</time><img src="https://myradio24.com/covers/549cf1ee199bbcaf.jpg" alt="Обложка: Если я буду танцевать" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Если я буду танцевать</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Баста &amp; Моя Мишель</span></span></li><li class="flex items-center gap-4 py-3 border-b border-white/5"><time class="w-14 shrink-0 font-mono text-sm text-[var(--pusk-muted)]" datetime="12:33">12:33</time><img src="https://myradio24.com/covers/0dfba13b6a103658.jpg" alt="Обложка: Потеряла Голову" loading="lazy" class="h-11 w-11 shrink-0 rounded-lg object-cover bg-white/5"><span class="min-w-0"><span class="block truncate font-semibold">Потеряла Голову</span><span class="block truncate text-sm text-[var(--pusk-muted)]">Ханна</span></span></li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Подкасты -->
+  <section id="podcasts" class="border-t border-white/5 py-16 sm:py-24">
+    <div class="mx-auto max-w-6xl px-5">
+      <div class="reveal">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-[var(--pusk-accent-2)]">Подкасты</p>
+        <h2 class="mt-3 text-3xl font-extrabold sm:text-5xl">Программы станции</h2>
+      </div>
+
+      <article class="card reveal mt-9 overflow-hidden p-7 sm:p-12">
+        <div class="flex flex-col gap-10 lg:flex-row lg:items-center lg:justify-between lg:gap-16">
+          <div class="min-w-0">
+            <span class="inline-flex items-center gap-2 rounded-full border border-white/10 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--pusk-muted)]">Дважды в неделю</span>
+            <h3 class="mt-5 text-[2.6rem] font-black leading-[0.95] sm:text-6xl lg:text-7xl">Wave FM Чарт</h3>
+            <p class="mt-5 max-w-xl text-base leading-relaxed text-[var(--pusk-muted)] sm:text-lg">
+              Два часа главных треков недели: весь чарт станции, свежие релизы и то, что чаще всего звучит в эфире. Слушайте прямо на этой странице — плеер внизу.
+            </p>
+          </div>
+          <div class="w-full shrink-0 lg:w-[22rem]">
+            <p class="text-xs font-bold uppercase tracking-[0.2em] text-[var(--pusk-muted)]">Расписание эфира</p>
+            <div class="mt-4 space-y-4">
+              <div class="rounded-2xl border border-white/10 px-6 py-5">
+                <p class="text-sm font-semibold uppercase tracking-[0.16em] text-[var(--pusk-accent-2)]">Пятница</p>
+                <p class="mt-2 text-3xl font-black tabular-nums sm:text-4xl">18:00 — 20:00</p>
+              </div>
+              <div class="rounded-2xl border border-white/10 px-6 py-5">
+                <p class="text-sm font-semibold uppercase tracking-[0.16em] text-[var(--pusk-accent-2)]">Воскресенье</p>
+                <p class="mt-2 text-3xl font-black tabular-nums sm:text-4xl">14:00 — 16:00</p>
+              </div>
+            </div>
+            <button type="button" data-play-toggle="" class="mt-6 w-full rounded-2xl bg-gradient-to-r from-[var(--pusk-accent)] to-[var(--pusk-accent-2)] px-6 py-4 text-base font-bold text-[#05060f] transition hover:opacity-90 is-playing" aria-pressed="true">
+              <span data-play-label="">Пауза</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 5. Чарт -->
+  <section id="chart" class="border-t border-white/5 py-16 sm:py-24">
+    <div class="mx-auto max-w-6xl px-5">
+      <div class="reveal">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-[var(--pusk-accent-2)]">Чарт</p>
+        <h2 class="mt-3 text-3xl font-extrabold sm:text-5xl">Wave FM Чарт</h2>
+        <p class="mt-4 max-w-2xl text-sm text-[var(--pusk-muted)] sm:text-base">
+          40 треков, которые чаще всего звучат в эфире. Нажмите на обложку — начнётся 30-секундное превью, оно пойдёт в нижней панели, и вы останетесь на этой странице. Полная версия открывается ссылкой на карточке.
+        </p>
+      </div>
+      <ol id="wf-chart" class="chart-list mt-10">
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">1</span>
+            <span class="track-move track-move--up" title="поднялся на 7"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 0 9.5 8H.5z"></path></svg>7</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/67/ac/2167accd-0afd-cd48-f741-a4eda0a78109/mzaf_3033571869154147715.plus.aac.p.m4a" data-title="Горгона" data-artist="Люся Чеботина" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/bb/3a/cebb3a8f-af11-a2be-95c9-439947950873/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Люся Чеботина — Горгона"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/bb/3a/cebb3a8f-af11-a2be-95c9-439947950873/cover.jpg/600x600bb.jpg" alt="Обложка трека Люся Чеботина — Горгона" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Горгона</p>
+            <p class="chart-artist">Люся Чеботина</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%B3%D0%BE%D1%80%D0%B3%D0%BE%D0%BD%D0%B0/6800380126?i=6800380127&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Люся Чеботина — Горгона"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">2</span>
+            
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/67/b0/c467b036-fab8-d54e-844b-e51d2b3b0bf7/mzaf_8520775984651539540.plus.aac.p.m4a" data-title="Bizarre" data-artist="Madonna &amp; Martin Garrix" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/8f/5d/eb8f5dcf-aec1-1f58-fbea-dc0bb086f1c8/093624819837.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Madonna &amp; Martin Garrix — Bizarre"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/8f/5d/eb8f5dcf-aec1-1f58-fbea-dc0bb086f1c8/093624819837.jpg/600x600bb.jpg" alt="Обложка трека Madonna &amp; Martin Garrix — Bizarre" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Bizarre</p>
+            <p class="chart-artist">Madonna &amp; Martin Garrix</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/bizarre/1892545087?i=1892545243&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Madonna &amp; Martin Garrix — Bizarre"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">3</span>
+            <span class="track-move track-move--up" title="поднялся на 4"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 0 9.5 8H.5z"></path></svg>4</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/06/f1/c606f166-9701-cf8a-a904-24d01dc5b264/mzaf_6874597754558834511.plus.aac.p.m4a" data-title="Если Я Буду Танцевать" data-artist="Баста &amp; Моя Мишель" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/a5/55/1ca55550-388e-1e77-103c-abf2809b2bf8/cover.png/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Баста &amp; Моя Мишель — Если Я Буду Танцевать"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/a5/55/1ca55550-388e-1e77-103c-abf2809b2bf8/cover.png/600x600bb.jpg" alt="Обложка трека Баста &amp; Моя Мишель — Если Я Буду Танцевать" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Если Я Буду Танцевать</p>
+            <p class="chart-artist">Баста &amp; Моя Мишель</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%B5%D1%81%D0%BB%D0%B8-%D1%8F-%D0%B1%D1%83%D0%B4%D1%83-%D1%82%D0%B0%D0%BD%D1%86%D0%B5%D0%B2%D0%B0%D1%82%D1%8C/6791142754?i=6791142755&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Баста &amp; Моя Мишель — Если Я Буду Танцевать"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">4</span>
+            <span class="track-move track-move--down" title="опустился на 3"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>3</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/4d/5c/fb4d5c69-8bf0-3742-a2b7-fc027039485b/mzaf_18437470416424445883.plus.aac.p.m4a" data-title="Dai Dai" data-artist="Shakira &amp; Burna Boy" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/4a/84/684a84c9-f6e3-ca17-d516-ee01a88c32ca/26UMGIM68511.rgb.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Shakira &amp; Burna Boy — Dai Dai"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/4a/84/684a84c9-f6e3-ca17-d516-ee01a88c32ca/26UMGIM68511.rgb.jpg/600x600bb.jpg" alt="Обложка трека Shakira &amp; Burna Boy — Dai Dai" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Dai Dai</p>
+            <p class="chart-artist">Shakira &amp; Burna Boy</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/dai-dai/6776010591?i=6776010744&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Shakira &amp; Burna Boy — Dai Dai"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">5</span>
+            <span class="track-move track-move--up" title="поднялся на 9"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 0 9.5 8H.5z"></path></svg>9</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/dc/85/82dc8573-9feb-b918-2fc5-bdbfb491ac73/mzaf_4241940843280829730.plus.aac.p.m4a" data-title="На Ресницах" data-artist="Градусы" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/b4/3d/44b43d42-7e06-3d09-3d5a-5ef7746baea9/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Градусы — На Ресницах"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/44/b4/3d/44b43d42-7e06-3d09-3d5a-5ef7746baea9/0.jpg/600x600bb.jpg" alt="Обложка трека Градусы — На Ресницах" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">На Ресницах</p>
+            <p class="chart-artist">Градусы</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%BD%D0%B0-%D1%80%D0%B5%D1%81%D0%BD%D0%B8%D1%86%D0%B0%D1%85/6771605435?i=6771605436&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Градусы — На Ресницах"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">6</span>
+            <span class="track-move track-move--up" title="поднялся на 4"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 0 9.5 8H.5z"></path></svg>4</span>
+          </div>
+          <span class="chart-cover chart-cover--empty"><img src="https://cdn-images.dzcdn.net/images/cover/2b3f88ba0dfa345a114ba77c3f024b78/1000x1000-000000-80-0-0.jpg" alt="Обложка трека Сергей Лазарев &amp; Полина Гагарина — Хэппи Энд" loading="lazy"></span>
+          <div class="chart-text">
+            <p class="chart-title">Хэппи Энд</p>
+            <p class="chart-artist">Сергей Лазарев &amp; Полина Гагарина</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://www.deezer.com/track/4063457061" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Сергей Лазарев &amp; Полина Гагарина — Хэппи Энд"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time chart-time--off" title="превью недоступно">—</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">7</span>
+            <span class="track-move track-move--down" title="опустился на 2"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>2</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/3a/db/f73adba7-a1da-8ccc-7ce3-8a20a9c6f799/mzaf_4774827316820379358.plus.aac.p.m4a" data-title="Невероятно" data-artist="Zvonkiy" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/6f/57/d96f57e7-4138-d9b1-67b3-533d8c73b06e/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Zvonkiy — Невероятно"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/6f/57/d96f57e7-4138-d9b1-67b3-533d8c73b06e/cover.jpg/600x600bb.jpg" alt="Обложка трека Zvonkiy — Невероятно" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Невероятно</p>
+            <p class="chart-artist">Zvonkiy</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%BD%D0%B5%D0%B2%D0%B5%D1%80%D0%BE%D1%8F%D1%82%D0%BD%D0%BE/6781272970?i=6781272971&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Zvonkiy — Невероятно"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">8</span>
+            <span class="track-move track-move--down" title="опустился на 5"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>5</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/68/2e/89682ef0-7606-39a1-8a01-e8dc578a7e50/mzaf_12349758678473529176.plus.aac.p.m4a" data-title="8901" data-artist="SERYABKINA, Dimma Urih" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/44/b7/8d44b7f4-04e9-8823-a93f-21557b69d574/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: SERYABKINA, Dimma Urih — 8901"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/44/b7/8d44b7f4-04e9-8823-a93f-21557b69d574/cover.jpg/600x600bb.jpg" alt="Обложка трека SERYABKINA, Dimma Urih — 8901" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">8901</p>
+            <p class="chart-artist">SERYABKINA, Dimma Urih</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/8901/6779276624?i=6779276625&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: SERYABKINA, Dimma Urih — 8901"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">9</span>
+            <span class="track-move track-move--new">NEW</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/71/c0/8e71c053-2ea2-4b17-ec93-ce515b1728ae/mzaf_18307262092983093504.plus.aac.p.m4a" data-title="Знак" data-artist="Toxi$, Дора" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/c3/dc/1ac3dc86-3154-9b9b-f26b-d82ae4093d68/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Toxi$, Дора — Знак"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/c3/dc/1ac3dc86-3154-9b9b-f26b-d82ae4093d68/cover.jpg/600x600bb.jpg" alt="Обложка трека Toxi$, Дора — Знак" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Знак</p>
+            <p class="chart-artist">Toxi$, Дора</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%B7%D0%BD%D0%B0%D0%BA/6793556681?i=6793556682&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Toxi$, Дора — Знак"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">10</span>
+            <span class="track-move track-move--new">NEW</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/e4/9a/0de49ab7-9d00-19d2-cae6-d998952ac365/mzaf_17081208677285503594.plus.aac.p.m4a" data-title="Без тебя" data-artist="LYRIQ" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/9b/46/079b46e8-cec2-e998-1fdc-c8a4832dad36/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: LYRIQ — Без тебя"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/9b/46/079b46e8-cec2-e998-1fdc-c8a4832dad36/cover.jpg/600x600bb.jpg" alt="Обложка трека LYRIQ — Без тебя" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Без тебя</p>
+            <p class="chart-artist">LYRIQ</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%B1%D0%B5%D0%B7-%D1%82%D0%B5%D0%B1%D1%8F/6813102827?i=6813102828&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: LYRIQ — Без тебя"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">11</span>
+            <span class="track-move track-move--down" title="опустился на 7"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>7</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/5d/2a/595d2adf-966e-cf7c-29e8-4f77f08c92e8/mzaf_8873765247097390876.plus.aac.p.m4a" data-title="Зелёные Глаза" data-artist="Люся Чеботина" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/e1/59/b4e1592a-6659-9515-32ab-afd35decb7b3/cover.png/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Люся Чеботина — Зелёные Глаза"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/e1/59/b4e1592a-6659-9515-32ab-afd35decb7b3/cover.png/600x600bb.jpg" alt="Обложка трека Люся Чеботина — Зелёные Глаза" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Зелёные Глаза</p>
+            <p class="chart-artist">Люся Чеботина</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%B7%D0%B5%D0%BB%D0%B5%D0%BD%D1%8B%D0%B5-%D0%B3%D0%BB%D0%B0%D0%B7%D0%B0/6782110459?i=6782110461&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Люся Чеботина — Зелёные Глаза"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">12</span>
+            <span class="track-move track-move--up" title="поднялся на 10"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 0 9.5 8H.5z"></path></svg>10</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/62/9d/c6629db9-3f9c-eb2b-780c-e72149682226/mzaf_4360398383334213919.plus.aac.p.m4a" data-title="Бриллиант" data-artist="SEVILLE &amp; Artik &amp; Asti" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/ae/64/ccae6455-7f5f-9d6d-c9c2-5fd2a2f0d30a/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: SEVILLE &amp; Artik &amp; Asti — Бриллиант"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cc/ae/64/ccae6455-7f5f-9d6d-c9c2-5fd2a2f0d30a/0.jpg/600x600bb.jpg" alt="Обложка трека SEVILLE &amp; Artik &amp; Asti — Бриллиант" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Бриллиант</p>
+            <p class="chart-artist">SEVILLE &amp; Artik &amp; Asti</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%B1%D1%80%D0%B8%D0%BB%D0%BB%D0%B8%D0%B0%D0%BD%D1%82/6790176773?i=6790176775&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: SEVILLE &amp; Artik &amp; Asti — Бриллиант"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">13</span>
+            <span class="track-move track-move--up" title="поднялся на 2"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 0 9.5 8H.5z"></path></svg>2</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/b9/11/b8b91128-4953-deb3-dfd2-03cc0db0d590/mzaf_14845401165037101969.plus.aac.p.m4a" data-title="Sad Girls" data-artist="Bebe Rexha &amp; David Guetta" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/e8/e4/c2e8e4f4-3f2a-d265-3512-c44a1e11459f/199316476927_cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Bebe Rexha &amp; David Guetta — Sad Girls"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/e8/e4/c2e8e4f4-3f2a-d265-3512-c44a1e11459f/199316476927_cover.jpg/600x600bb.jpg" alt="Обложка трека Bebe Rexha &amp; David Guetta — Sad Girls" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Sad Girls</p>
+            <p class="chart-artist">Bebe Rexha &amp; David Guetta</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/sad-girls/1891886535?i=1891886776&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Bebe Rexha &amp; David Guetta — Sad Girls"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">14</span>
+            <span class="track-move track-move--new">NEW</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/62/f5/f162f5ff-0044-5a59-7813-044530686569/mzaf_10624503155685176492.plus.aac.p.m4a" data-title="Girl" data-artist="Jonas Blue" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/80/c5/f080c567-40f5-dade-2575-32665f8834d2/826194715090.png/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Jonas Blue — Girl"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/80/c5/f080c567-40f5-dade-2575-32665f8834d2/826194715090.png/600x600bb.jpg" alt="Обложка трека Jonas Blue — Girl" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Girl</p>
+            <p class="chart-artist">Jonas Blue</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/girl/1894865286?i=1894865288&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Jonas Blue — Girl"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">15</span>
+            <span class="track-move track-move--down" title="опустился на 2"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>2</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/33/bc/d233bca3-2265-0cab-94be-02d302ee539a/mzaf_13138743702034382528.plus.aac.p.m4a" data-title="МЫ" data-artist="IOWA" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/11/c0/1111c025-f5b4-851f-55ba-60013098465e/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: IOWA — МЫ"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/11/c0/1111c025-f5b4-851f-55ba-60013098465e/0.jpg/600x600bb.jpg" alt="Обложка трека IOWA — МЫ" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">МЫ</p>
+            <p class="chart-artist">IOWA</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%BC%D1%8B/6780772606?i=6780772607&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: IOWA — МЫ"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">16</span>
+            <span class="track-move track-move--down" title="опустился на 4"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>4</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/1d/aa/e31daa6b-fa01-728e-0573-ac62ffb03a1c/mzaf_8096711314319770364.plus.aac.p.m4a" data-title="На счастье" data-artist="Dabro" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/7a/37/6c7a37f1-8f84-79b7-5614-2c3f8d574498/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Dabro — На счастье"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/7a/37/6c7a37f1-8f84-79b7-5614-2c3f8d574498/cover.jpg/600x600bb.jpg" alt="Обложка трека Dabro — На счастье" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">На счастье</p>
+            <p class="chart-artist">Dabro</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%BD%D0%B0-%D1%81%D1%87%D0%B0%D1%81%D1%82%D1%8C%D0%B5/6790792480?i=6790792481&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Dabro — На счастье"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">17</span>
+            <span class="track-move track-move--down" title="опустился на 11"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>11</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/89/4d/48894def-36b6-0085-9184-b28a200cf47a/mzaf_6109765307626823795.plus.aac.p.m4a" data-title="Self Aware" data-artist="Temper City" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/63/6e/ba636e4b-5c9a-e89c-87d3-1a9ab7773644/1084252.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Temper City — Self Aware"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/63/6e/ba636e4b-5c9a-e89c-87d3-1a9ab7773644/1084252.jpg/600x600bb.jpg" alt="Обложка трека Temper City — Self Aware" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Self Aware</p>
+            <p class="chart-artist">Temper City</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/self-aware/1877803357?i=1877803360&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Temper City — Self Aware"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">18</span>
+            <span class="track-move track-move--new">NEW</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/d1/be/52d1bec1-76f5-4bbe-a6c9-11607491caed/mzaf_11057424797528343068.plus.aac.p.m4a" data-title="Москва-река" data-artist="Юлианна Караулова" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/f1/3f/e3f13fb3-05f6-0ef0-6c78-1d3046244dd3/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Юлианна Караулова — Москва-река"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/f1/3f/e3f13fb3-05f6-0ef0-6c78-1d3046244dd3/0.jpg/600x600bb.jpg" alt="Обложка трека Юлианна Караулова — Москва-река" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Москва-река</p>
+            <p class="chart-artist">Юлианна Караулова</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0-%D1%80%D0%B5%D0%BA%D0%B0/6811006675?i=6811006946&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Юлианна Караулова — Москва-река"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">19</span>
+            
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/76/6b/20766b79-70d4-d3d1-cf20-051a87ef03d4/mzaf_18147621111986231125.plus.aac.p.m4a" data-title="Санта Лючия" data-artist="GAYAZOVS BROTHERS" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/10/0c/3b100c3d-5010-f5ee-7a87-24ef9a6e01a4/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: GAYAZOVS BROTHERS — Санта Лючия"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/10/0c/3b100c3d-5010-f5ee-7a87-24ef9a6e01a4/0.jpg/600x600bb.jpg" alt="Обложка трека GAYAZOVS BROTHERS — Санта Лючия" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Санта Лючия</p>
+            <p class="chart-artist">GAYAZOVS BROTHERS</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D1%81%D0%B0%D0%BD%D1%82%D0%B0-%D0%BB%D1%8E%D1%87%D0%B8%D1%8F/6782062374?i=6782062375&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: GAYAZOVS BROTHERS — Санта Лючия"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">20</span>
+            <span class="track-move track-move--down" title="опустился на 4"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>4</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/bd/e7/d9bde7e3-3ad6-17f6-8985-05cba0a8ede1/mzaf_14327897728342970864.plus.aac.p.m4a" data-title="Body Talk" data-artist="Alle Farben feat. René Miller" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/f5/51/46f551a8-b294-d147-0a88-25a49bc196a0/26UMGIM22011.rgb.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Alle Farben feat. René Miller — Body Talk"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/f5/51/46f551a8-b294-d147-0a88-25a49bc196a0/26UMGIM22011.rgb.jpg/600x600bb.jpg" alt="Обложка трека Alle Farben feat. René Miller — Body Talk" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Body Talk</p>
+            <p class="chart-artist">Alle Farben feat. René Miller</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/body-talk-feat-ren%C3%A9-miller/1879501929?i=1879502148&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Alle Farben feat. René Miller — Body Talk"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">21</span>
+            <span class="track-move track-move--down" title="опустился на 10"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>10</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/36/74/39367421-9368-09ad-843f-9f73760f213d/mzaf_6519654157885918930.plus.aac.p.m4a" data-title="Ты помнишь" data-artist="Мари Краймбрери" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/22/53/2d2253d6-4466-fb3e-a671-cdccf34e4277/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Мари Краймбрери — Ты помнишь"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/22/53/2d2253d6-4466-fb3e-a671-cdccf34e4277/cover.jpg/600x600bb.jpg" alt="Обложка трека Мари Краймбрери — Ты помнишь" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Ты помнишь</p>
+            <p class="chart-artist">Мари Краймбрери</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D1%82%D1%8B-%D0%BF%D0%BE%D0%BC%D0%BD%D0%B8%D1%88%D1%8C/6780793034?i=6780793035&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Мари Краймбрери — Ты помнишь"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">22</span>
+            <span class="track-move track-move--new">NEW</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/9b/49/749b49ae-26a1-f090-483b-3b6b1c00ac92/mzaf_17854962159038711306.plus.aac.p.m4a" data-title="What If" data-artist="Neptunica" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/c6/e3/29c6e3a3-ec5f-a405-4e90-e136d13a60cc/8718522597015.png/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Neptunica — What If"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/c6/e3/29c6e3a3-ec5f-a405-4e90-e136d13a60cc/8718522597015.png/600x600bb.jpg" alt="Обложка трека Neptunica — What If" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">What If</p>
+            <p class="chart-artist">Neptunica</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/what-if/6768255803?i=6768255804&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Neptunica — What If"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">23</span>
+            <span class="track-move track-move--down" title="опустился на 2"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>2</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/3b/fb/cb3bfb2b-56b8-7273-0bff-70aa04ba26f0/mzaf_14579155536031103846.plus.aac.p.m4a" data-title="Take Me There" data-artist="DA TI" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/3e/fe/f73efe5f-6422-da7d-fe93-cf4461a8c712/054391212542.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: DA TI — Take Me There"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f7/3e/fe/f73efe5f-6422-da7d-fe93-cf4461a8c712/054391212542.jpg/600x600bb.jpg" alt="Обложка трека DA TI — Take Me There" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Take Me There</p>
+            <p class="chart-artist">DA TI</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/take-me-there/6786993735?i=6786993744&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: DA TI — Take Me There"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">24</span>
+            <span class="track-move track-move--down" title="опустился на 7"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>7</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/6f/06/c06f06ff-53b7-88d1-20f0-cfe5439eb895/mzaf_11559307710263237391.plus.aac.p.m4a" data-title="Давай Не Ждать" data-artist="Мари Краймбрери" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/f2/5c/62f25c0c-5895-fee9-3464-c04d30b15da7/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Мари Краймбрери — Давай Не Ждать"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/f2/5c/62f25c0c-5895-fee9-3464-c04d30b15da7/cover.jpg/600x600bb.jpg" alt="Обложка трека Мари Краймбрери — Давай Не Ждать" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Давай Не Ждать</p>
+            <p class="chart-artist">Мари Краймбрери</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%B4%D0%B0%D0%B2%D0%B0%D0%B9-%D0%BD%D0%B5-%D0%B6%D0%B4%D0%B0%D1%82%D1%8C/1887796706?i=1887796708&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Мари Краймбрери — Давай Не Ждать"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">25</span>
+            <span class="track-move track-move--down" title="опустился на 5"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>5</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/41/76/7a417671-3c44-e49b-0159-02bbc7c019b0/mzaf_8066749714441367442.plus.aac.p.m4a" data-title="Manhattan" data-artist="Carlita &amp; Sofi Tukker" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/c6/74/c1c67429-10f9-ac81-f8ec-0d5ceded7e02/5054429213553.png/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Carlita &amp; Sofi Tukker — Manhattan"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/c6/74/c1c67429-10f9-ac81-f8ec-0d5ceded7e02/5054429213553.png/600x600bb.jpg" alt="Обложка трека Carlita &amp; Sofi Tukker — Manhattan" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Manhattan</p>
+            <p class="chart-artist">Carlita &amp; Sofi Tukker</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/manhattan/6772289005?i=6772289008&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Carlita &amp; Sofi Tukker — Manhattan"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">26</span>
+            <span class="track-move track-move--down" title="опустился на 17"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>17</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/77/f1/2877f160-3908-ddc1-3809-306c0d9f8cae/mzaf_4039598198762112091.plus.aac.p.m4a" data-title="Shades of Blue" data-artist="John Summit &amp; Julia Church &amp; Devault" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/2a/b9/3e2ab937-0ea6-c02b-3c57-afe28f9aa2a2/198704984693_Cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: John Summit &amp; Julia Church &amp; Devault — Shades of Blue"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/2a/b9/3e2ab937-0ea6-c02b-3c57-afe28f9aa2a2/198704984693_Cover.jpg/600x600bb.jpg" alt="Обложка трека John Summit &amp; Julia Church &amp; Devault — Shades of Blue" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Shades of Blue</p>
+            <p class="chart-artist">John Summit &amp; Julia Church &amp; Devault</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/shades-of-blue/1874015470?i=1874015488&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: John Summit &amp; Julia Church &amp; Devault — Shades of Blue"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">27</span>
+            <span class="track-move track-move--down" title="опустился на 4"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>4</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/10/aa/9b10aa80-5884-1cb8-1618-07bdcbe58cbe/mzaf_18356418070036658536.plus.aac.p.m4a" data-title="Лето" data-artist="Feduk &amp; Jony" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/f3/9a/1af39a34-2d05-512d-074a-60b12fa18acc/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Feduk &amp; Jony — Лето"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/f3/9a/1af39a34-2d05-512d-074a-60b12fa18acc/0.jpg/600x600bb.jpg" alt="Обложка трека Feduk &amp; Jony — Лето" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Лето</p>
+            <p class="chart-artist">Feduk &amp; Jony</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/leto/6775024826?i=6775025337&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Feduk &amp; Jony — Лето"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">28</span>
+            <span class="track-move track-move--down" title="опустился на 4"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>4</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/5c/22/e75c22b4-f44a-b9a8-d401-63197cb75191/mzaf_18113839483971952063.plus.aac.p.m4a" data-title="Mi Chico" data-artist="DJ Goja &amp; Jason Derulo &amp; Melody" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/aa/2b/c5aa2b28-7860-b387-fec4-4cefd5096150/712132026161_cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: DJ Goja &amp; Jason Derulo &amp; Melody — Mi Chico"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/aa/2b/c5aa2b28-7860-b387-fec4-4cefd5096150/712132026161_cover.jpg/600x600bb.jpg" alt="Обложка трека DJ Goja &amp; Jason Derulo &amp; Melody — Mi Chico" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Mi Chico</p>
+            <p class="chart-artist">DJ Goja &amp; Jason Derulo &amp; Melody</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/mi-chico-jason-derulo-x-melody-version/6778928203?i=6778928204&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: DJ Goja &amp; Jason Derulo &amp; Melody — Mi Chico"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">29</span>
+            <span class="track-move track-move--up" title="поднялся на 9"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 0 9.5 8H.5z"></path></svg>9</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/73/fb/0a73fb76-54b3-5f9f-266b-1177c213b390/mzaf_1797650447408090237.plus.aac.p.m4a" data-title="Журавли" data-artist="Клава Кока &amp; JONY" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/87/39/06873966-27fa-eb09-752f-7838ab37b200/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Клава Кока &amp; JONY — Журавли"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/87/39/06873966-27fa-eb09-752f-7838ab37b200/cover.jpg/600x600bb.jpg" alt="Обложка трека Клава Кока &amp; JONY — Журавли" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Журавли</p>
+            <p class="chart-artist">Клава Кока &amp; JONY</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%B6%D1%83%D1%80%D0%B0%D0%B2%D0%BB%D0%B8/6800762126?i=6800762526&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Клава Кока &amp; JONY — Журавли"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">30</span>
+            <span class="track-move track-move--down" title="опустился на 5"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>5</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/b6/06/36b606c3-5306-c93d-9643-5bc35b132c67/mzaf_18356000861425498906.plus.aac.p.m4a" data-title="Hello (The Sun Is Up Where Are You)" data-artist="MIZMO" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/37/c2/3537c2ed-0ae6-74e5-61d8-1080f97d7f44/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: MIZMO — Hello (The Sun Is Up Where Are You)"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/35/37/c2/3537c2ed-0ae6-74e5-61d8-1080f97d7f44/cover.jpg/600x600bb.jpg" alt="Обложка трека MIZMO — Hello (The Sun Is Up Where Are You)" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Hello (The Sun Is Up Where Are You)</p>
+            <p class="chart-artist">MIZMO</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/hello-the-sun-is-up-where-are-you/1893371940?i=1893372296&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: MIZMO — Hello (The Sun Is Up Where Are You)"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">31</span>
+            <span class="track-move track-move--down" title="опустился на 5"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>5</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/6e/ff/bc6efff2-7b01-fa03-3f5c-25faee57d4a8/mzaf_11497029225289219628.plus.aac.p.m4a" data-title="Феникс" data-artist="BEARWOLF" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/fa/f3/16faf31d-ea7f-be83-cc25-64bcd83252b1/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: BEARWOLF — Феникс"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/fa/f3/16faf31d-ea7f-be83-cc25-64bcd83252b1/0.jpg/600x600bb.jpg" alt="Обложка трека BEARWOLF — Феникс" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Феникс</p>
+            <p class="chart-artist">BEARWOLF</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D1%84%D0%B5%D0%BD%D0%B8%D0%BA%D1%81/1877777286?i=1877777287&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: BEARWOLF — Феникс"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">32</span>
+            
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/13/a4/8b13a41f-2ecc-6536-e1f3-59c71fff8484/mzaf_4537385304036919017.plus.aac.p.m4a" data-title="На Малиновой Луне" data-artist="Моя Мишель" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6e/85/a2/6e85a27d-dbd2-a53d-9e50-6dc61e221b54/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Моя Мишель — На Малиновой Луне"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6e/85/a2/6e85a27d-dbd2-a53d-9e50-6dc61e221b54/cover.jpg/600x600bb.jpg" alt="Обложка трека Моя Мишель — На Малиновой Луне" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">На Малиновой Луне</p>
+            <p class="chart-artist">Моя Мишель</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%BD%D0%B0-%D0%BC%D0%B0%D0%BB%D0%B8%D0%BD%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BB%D1%83%D0%BD%D0%B5/1895394106?i=6763598333&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Моя Мишель — На Малиновой Луне"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">33</span>
+            <span class="track-move track-move--down" title="опустился на 4"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>4</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/6a/13/d56a1388-9b6a-94a4-4c34-3bb70ec0ab72/mzaf_1396857457479337489.plus.aac.p.m4a" data-title="Fever Dream" data-artist="Alex Warren" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/f7/65/bef765dc-cf56-c979-976e-2e133040793f/075679588937.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Alex Warren — Fever Dream"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/f7/65/bef765dc-cf56-c979-976e-2e133040793f/075679588937.jpg/600x600bb.jpg" alt="Обложка трека Alex Warren — Fever Dream" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Fever Dream</p>
+            <p class="chart-artist">Alex Warren</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/fever-dream/1879983782?i=1879983789&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Alex Warren — Fever Dream"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">34</span>
+            <span class="track-move track-move--down" title="опустился на 7"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>7</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/d2/09/a9d209b4-55a5-67e8-2e15-949cb00e716d/mzaf_11935934741751979581.plus.aac.p.m4a" data-title="Movin' To The Sun" data-artist="HUGEL, Ultra Naté, Imael Angel" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: HUGEL, Ultra Naté, Imael Angel — Movin' To The Sun"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/61/7a/96617ab5-51da-7cfc-97e5-c5a6a893c210/1087654.jpg/600x600bb.jpg" alt="Обложка трека HUGEL, Ultra Naté, Imael Angel — Movin' To The Sun" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Movin' To The Sun</p>
+            <p class="chart-artist">HUGEL, Ultra Naté, Imael Angel</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/movin-to-the-sun/6769069923?i=6769070199&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: HUGEL, Ultra Naté, Imael Angel — Movin' To The Sun"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">35</span>
+            <span class="track-move track-move--down" title="опустился на 7"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>7</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/d6/ea/c9d6eafa-35cd-fcd1-2dec-cacebafcd38e/mzaf_7726606704135925472.plus.aac.p.m4a" data-title="Аутентичная" data-artist="LYRIQ" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/be/0c/f8be0cd1-3b8b-f57f-eb0e-0b30c116e7c5/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: LYRIQ — Аутентичная"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/be/0c/f8be0cd1-3b8b-f57f-eb0e-0b30c116e7c5/cover.jpg/600x600bb.jpg" alt="Обложка трека LYRIQ — Аутентичная" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Аутентичная</p>
+            <p class="chart-artist">LYRIQ</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%B0%D1%83%D1%82%D0%B5%D0%BD%D1%82%D0%B8%D1%87%D0%BD%D0%B0%D1%8F/6789051507?i=6789051508&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: LYRIQ — Аутентичная"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">36</span>
+            
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/4e/13/004e13a4-b90f-a14e-603d-25203940bbce/mzaf_8903993555173668810.plus.aac.p.m4a" data-title="Настоящие" data-artist="Mary Gu" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/ca/4d/6bca4d49-9800-f4c7-a04f-2f3c76ea1fe4/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Mary Gu — Настоящие"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6b/ca/4d/6bca4d49-9800-f4c7-a04f-2f3c76ea1fe4/0.jpg/600x600bb.jpg" alt="Обложка трека Mary Gu — Настоящие" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Настоящие</p>
+            <p class="chart-artist">Mary Gu</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%BD%D0%B0%D1%81%D1%82%D0%BE%D1%8F%D1%89%D0%B8%D0%B5/6788700309?i=6788700312&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Mary Gu — Настоящие"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">37</span>
+            <span class="track-move track-move--up" title="поднялся на 3"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 0 9.5 8H.5z"></path></svg>3</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/14/35/b014358f-4fc8-e6f7-7749-4888e984324e/mzaf_14039422486302729247.plus.aac.p.m4a" data-title="Красота" data-artist="Zvonkiy" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/9b/73/209b7382-7752-1676-afcb-2d4b642a81d3/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Zvonkiy — Красота"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/9b/73/209b7382-7752-1676-afcb-2d4b642a81d3/cover.jpg/600x600bb.jpg" alt="Обложка трека Zvonkiy — Красота" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Красота</p>
+            <p class="chart-artist">Zvonkiy</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D1%82%D0%B0/6803520299?i=6803520300&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Zvonkiy — Красота"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">38</span>
+            <span class="track-move track-move--down" title="опустился на 4"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>4</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/af/bd/96afbdc4-6efb-e53e-184c-71f27bebd98c/mzaf_5432938911842789958.plus.aac.p.m4a" data-title="Шадэ" data-artist="By Индия, Xcho, Мот" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/bb/9a/53bb9a92-fc7e-e6c5-68d2-25f3701f7ed7/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: By Индия, Xcho, Мот — Шадэ"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/bb/9a/53bb9a92-fc7e-e6c5-68d2-25f3701f7ed7/cover.jpg/600x600bb.jpg" alt="Обложка трека By Индия, Xcho, Мот — Шадэ" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Шадэ</p>
+            <p class="chart-artist">By Индия, Xcho, Мот</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D1%88%D0%B0%D0%B4%D1%8D/6766252274?i=6766252279&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: By Индия, Xcho, Мот — Шадэ"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">39</span>
+            <span class="track-move track-move--down" title="опустился на 21"><svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true"><path d="M5 10 .5 2h9z"></path></svg>21</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/e6/ba/41e6ba52-b1ef-79e5-30fe-83dabe24a318/mzaf_5534575526040109298.plus.aac.p.m4a" data-title="Улетай" data-artist="5УТРА" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/30/71/8d307169-9eb5-607c-6498-c93ed07088c8/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: 5УТРА — Улетай"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/30/71/8d307169-9eb5-607c-6498-c93ed07088c8/cover.jpg/600x600bb.jpg" alt="Обложка трека 5УТРА — Улетай" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Улетай</p>
+            <p class="chart-artist">5УТРА</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D1%83%D0%BB%D0%B5%D1%82%D0%B0%D0%B9/6810141589?i=6810141591&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: 5УТРА — Улетай"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <div class="chart-rank">
+            <span class="chart-num">40</span>
+            <span class="track-move track-move--new">NEW</span>
+          </div>
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/a5/9f/68a59fc5-beab-4298-acd0-ebbe587f9cfb/mzaf_16357440697032856219.plus.aac.p.m4a" data-title="Bass Persuades" data-artist="Miley Cyrus" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/af/51/ffaf51a6-d711-6f92-a5d6-f90e98014f0f/075679564061.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Miley Cyrus — Bass Persuades"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/af/51/ffaf51a6-d711-6f92-a5d6-f90e98014f0f/075679564061.jpg/600x600bb.jpg" alt="Обложка трека Miley Cyrus — Bass Persuades" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Bass Persuades</p>
+            <p class="chart-artist">Miley Cyrus</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/bass-persuades/6807197456?i=6807197459&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Miley Cyrus — Bass Persuades"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5. Новинки -->
+  <section id="new" style="order:-1" class="border-t border-white/5 py-16 sm:py-24">
+    <div class="mx-auto max-w-6xl px-5">
+      <div class="reveal is-visible">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-[var(--pusk-accent-2)]">Новинки</p>
+        <h2 class="mt-3 text-3xl font-extrabold sm:text-5xl">Свежие релизы в ротации</h2>
+        <p class="mt-4 max-w-2xl text-sm text-[var(--pusk-muted)] sm:text-base">
+          Треки, которые станция только что добавила в эфир. Нажмите на обложку — 30 секунд прозвучат прямо здесь, в нижней панели, и вы останетесь на этой странице.
+        </p>
+      </div>
+      <ul id="wf-new" class="chart-list mt-8">
+        <li class="chart-row reveal is-visible">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/d1/8b/06d18b8d-2133-cccb-1e98-c426d5bc1936/mzaf_10878618378813497824.plus.aac.p.m4a" data-title="Нежность" data-artist="HOLLYFLAME" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/47/b3/f947b3e0-2767-0b83-e201-487481327dc7/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: HOLLYFLAME — Нежность"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/47/b3/f947b3e0-2767-0b83-e201-487481327dc7/0.jpg/600x600bb.jpg" alt="Обложка трека HOLLYFLAME — Нежность" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Нежность</p>
+            <p class="chart-artist">HOLLYFLAME</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/%D0%BD%D0%B5%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%8C/1841008382?i=1841008383&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: HOLLYFLAME — Нежность"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal is-visible">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/9a/7b/de9a7bb3-d52a-5002-00ea-db20cba4340b/mzaf_10642677917946963172.plus.aac.p.m4a" data-title="Let Me Forget You" data-artist="Warriner &amp; LORYN" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/ed/4a/a1ed4a86-cb29-a875-8222-07d9826af04b/820233603270.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Warriner &amp; LORYN — Let Me Forget You"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/ed/4a/a1ed4a86-cb29-a875-8222-07d9826af04b/820233603270.jpg/600x600bb.jpg" alt="Обложка трека Warriner &amp; LORYN — Let Me Forget You" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Let Me Forget You</p>
+            <p class="chart-artist">Warriner &amp; LORYN</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/let-me-forget-you/6777149423?i=6777149426&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Warriner &amp; LORYN — Let Me Forget You"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal is-visible">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/a5/9f/68a59fc5-beab-4298-acd0-ebbe587f9cfb/mzaf_16357440697032856219.plus.aac.p.m4a" data-title="Bass Persuades" data-artist="Miley Cyrus" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/af/51/ffaf51a6-d711-6f92-a5d6-f90e98014f0f/075679564061.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Miley Cyrus — Bass Persuades"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/af/51/ffaf51a6-d711-6f92-a5d6-f90e98014f0f/075679564061.jpg/600x600bb.jpg" alt="Обложка трека Miley Cyrus — Bass Persuades" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Bass Persuades</p>
+            <p class="chart-artist">Miley Cyrus</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/bass-persuades/6807197456?i=6807197459&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Miley Cyrus — Bass Persuades"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal is-visible">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/7e/49/427e4932-9be0-efa8-feba-4712b29dba72/mzaf_12754766734523621925.plus.aac.p.m4a" data-title="Samba" data-artist="Morandi" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/a8/05/20a80579-44f1-a42a-2079-ee25b04babc2/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Morandi — Samba"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/a8/05/20a80579-44f1-a42a-2079-ee25b04babc2/cover.jpg/600x600bb.jpg" alt="Обложка трека Morandi — Samba" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Samba</p>
+            <p class="chart-artist">Morandi</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/samba/6824432321?i=6824432325&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Morandi — Samba"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/48/5d/55485d5d-098d-0395-d983-f102b3140332/mzaf_13714250672730549329.plus.aac.p.m4a" data-title="Королевство кривых зеркал" data-artist="Mary Gu" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/94/a6/0794a64f-1631-d43e-b1d7-b9bbd472e3c1/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Mary Gu — Королевство кривых зеркал"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/94/a6/0794a64f-1631-d43e-b1d7-b9bbd472e3c1/0.jpg/600x600bb.jpg" alt="Обложка трека Mary Gu — Королевство кривых зеркал" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Королевство кривых зеркал</p>
+            <p class="chart-artist">Mary Gu</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%BE-%D0%BA%D1%80%D0%B8%D0%B2%D1%8B%D1%85-%D0%B7%D0%B5%D1%80%D0%BA%D0%B0%D0%BB/6823386335?i=6823386337&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Mary Gu — Королевство кривых зеркал"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/e4/9a/0de49ab7-9d00-19d2-cae6-d998952ac365/mzaf_17081208677285503594.plus.aac.p.m4a" data-title="Без тебя" data-artist="LYRIQ" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/9b/46/079b46e8-cec2-e998-1fdc-c8a4832dad36/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: LYRIQ — Без тебя"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/9b/46/079b46e8-cec2-e998-1fdc-c8a4832dad36/cover.jpg/600x600bb.jpg" alt="Обложка трека LYRIQ — Без тебя" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Без тебя</p>
+            <p class="chart-artist">LYRIQ</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%B1%D0%B5%D0%B7-%D1%82%D0%B5%D0%B1%D1%8F/6813102827?i=6813102828&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: LYRIQ — Без тебя"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/54/a3/2154a310-51fd-b356-1e11-eba38e592a2b/mzaf_12715545933912313274.plus.aac.p.m4a" data-title="Почему?" data-artist="5sta Family" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/a0/61/b5a06133-eb8c-8534-e322-bd5a90dc35cb/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: 5sta Family — Почему?"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b5/a0/61/b5a06133-eb8c-8534-e322-bd5a90dc35cb/0.jpg/600x600bb.jpg" alt="Обложка трека 5sta Family — Почему?" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Почему?</p>
+            <p class="chart-artist">5sta Family</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/%D0%BF%D0%BE%D1%87%D0%B5%D0%BC%D1%83/6820343862?i=6820343863&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: 5sta Family — Почему?"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/14/35/b014358f-4fc8-e6f7-7749-4888e984324e/mzaf_14039422486302729247.plus.aac.p.m4a" data-title="Красота" data-artist="Zvonkiy" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/9b/73/209b7382-7752-1676-afcb-2d4b642a81d3/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Zvonkiy — Красота"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/20/9b/73/209b7382-7752-1676-afcb-2d4b642a81d3/cover.jpg/600x600bb.jpg" alt="Обложка трека Zvonkiy — Красота" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Красота</p>
+            <p class="chart-artist">Zvonkiy</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/%D0%BA%D1%80%D0%B0%D1%81%D0%BE%D1%82%D0%B0/6803520299?i=6803520300&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Zvonkiy — Красота"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/62/19/43621959-fb39-0560-8d37-83c7d671c93d/mzaf_8062273020390828351.plus.aac.p.m4a" data-title="Us Against The World" data-artist="December 10" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/ed/a7/aeeda779-ec90-fd7f-cb59-9e1552c30640/26UMGIM71282.rgb.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: December 10 — Us Against The World"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/ed/a7/aeeda779-ec90-fd7f-cb59-9e1552c30640/26UMGIM71282.rgb.jpg/600x600bb.jpg" alt="Обложка трека December 10 — Us Against The World" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Us Against The World</p>
+            <p class="chart-artist">December 10</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/us-against-the-world/6777159639?i=6777159645&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: December 10 — Us Against The World"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/10/40/0f1040bf-c877-8f1c-653b-1059ab777192/mzaf_4399820215369488497.plus.aac.p.m4a" data-title="Нравится" data-artist="Женя Трофимов &amp; Комната культуры" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/d9/6e/7fd96e5e-7ed6-78c4-a3e4-dd7b80b745de/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Женя Трофимов &amp; Комната культуры — Нравится"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/d9/6e/7fd96e5e-7ed6-78c4-a3e4-dd7b80b745de/0.jpg/600x600bb.jpg" alt="Обложка трека Женя Трофимов &amp; Комната культуры — Нравится" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Нравится</p>
+            <p class="chart-artist">Женя Трофимов &amp; Комната культуры</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/%D0%BD%D1%80%D0%B0%D0%B2%D0%B8%D1%82%D1%81%D1%8F/6800312964?i=6800312966&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Женя Трофимов &amp; Комната культуры — Нравится"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/82/ff/3282ff05-654b-b8f7-9536-d2acc072e1b4/mzaf_15430697705089592756.plus.aac.p.m4a" data-title="Primadonna" data-artist="twocolors" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/31/be/d331bef0-1fba-75d4-8d7d-1bc711decd1a/26UM1IM01509.rgb.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: twocolors — Primadonna"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/31/be/d331bef0-1fba-75d4-8d7d-1bc711decd1a/26UM1IM01509.rgb.jpg/600x600bb.jpg" alt="Обложка трека twocolors — Primadonna" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Primadonna</p>
+            <p class="chart-artist">twocolors</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/primadonna/6801342297?i=6801342298&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: twocolors — Primadonna"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/74/ef/fa74ef20-0f4f-a16e-f9ac-4ea3fcb9d286/mzaf_17468250364576629.plus.aac.p.m4a" data-title="Спектакль" data-artist="by Индия" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/b8/a8/ceb8a8d8-63c4-c85f-eb05-b257f9afa3c4/4660275302573.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: by Индия — Спектакль"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/b8/a8/ceb8a8d8-63c4-c85f-eb05-b257f9afa3c4/4660275302573.jpg/600x600bb.jpg" alt="Обложка трека by Индия — Спектакль" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Спектакль</p>
+            <p class="chart-artist">by Индия</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/%D1%81%D0%BF%D0%B5%D0%BA%D1%82%D0%B0%D0%BA%D0%BB%D1%8C/6800005172?i=6800005388&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: by Индия — Спектакль"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/f1/c4/4af1c4a8-733e-aa4a-71f1-bf97988b5593/mzaf_16792772597773455549.plus.aac.p.m4a" data-title="Take Me Back" data-artist="Kygo, Max McNown" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/2e/f3/602ef331-7505-ad02-6249-6422059811f8/196874566572.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Kygo, Max McNown — Take Me Back"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/60/2e/f3/602ef331-7505-ad02-6249-6422059811f8/196874566572.jpg/600x600bb.jpg" alt="Обложка трека Kygo, Max McNown — Take Me Back" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Take Me Back</p>
+            <p class="chart-artist">Kygo, Max McNown</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/take-me-back/6785960750?i=6785960751&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Kygo, Max McNown — Take Me Back"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/89/04/638904fd-cc97-3679-6cfb-cb746159bdc9/mzaf_6601011474720108326.plus.aac.p.m4a" data-title="Химия" data-artist="unique, nkeeei, ARTEM SHILOVETS, Мэйби Бэйби" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/11/11/441111ac-d186-f16c-5fae-03e3defeee60/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: unique, nkeeei, ARTEM SHILOVETS, Мэйби Бэйби — Химия"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/11/11/441111ac-d186-f16c-5fae-03e3defeee60/cover.jpg/600x600bb.jpg" alt="Обложка трека unique, nkeeei, ARTEM SHILOVETS, Мэйби Бэйби — Химия" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Химия</p>
+            <p class="chart-artist">unique, nkeeei, ARTEM SHILOVETS, Мэйби Бэйби</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/%D1%85%D0%B8%D0%BC%D0%B8%D1%8F/6814946686?i=6814946692&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: unique, nkeeei, ARTEM SHILOVETS, Мэйби Бэйби — Химия"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/74/9b/49/749b49ae-26a1-f090-483b-3b6b1c00ac92/mzaf_17854962159038711306.plus.aac.p.m4a" data-title="What If" data-artist="Neptunica" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/c6/e3/29c6e3a3-ec5f-a405-4e90-e136d13a60cc/8718522597015.png/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Neptunica — What If"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/c6/e3/29c6e3a3-ec5f-a405-4e90-e136d13a60cc/8718522597015.png/600x600bb.jpg" alt="Обложка трека Neptunica — What If" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">What If</p>
+            <p class="chart-artist">Neptunica</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/what-if/6768255803?i=6768255804&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Neptunica — What If"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/a2/55/fda255c8-ab69-beed-ca0d-e375b8baede3/mzaf_14000269390533845658.plus.aac.p.m4a" data-title="Slow Down" data-artist="DÏVÄG" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/bc/0a/6abc0a20-001b-d794-f45f-e2b2974de62c/cover.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: DÏVÄG — Slow Down"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/bc/0a/6abc0a20-001b-d794-f45f-e2b2974de62c/cover.jpg/600x600bb.jpg" alt="Обложка трека DÏVÄG — Slow Down" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Slow Down</p>
+            <p class="chart-artist">DÏVÄG</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/us/album/slow-down-cant-stop-thinking/6775783392?i=6775783616&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: DÏVÄG — Slow Down"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+        <li class="chart-row reveal">
+          <button type="button" class="chart-cover" data-preview-btn="" data-preview="https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/d1/be/52d1bec1-76f5-4bbe-a6c9-11607491caed/mzaf_11057424797528343068.plus.aac.p.m4a" data-title="Москва-река" data-artist="Юлианна Караулова" data-art="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/f1/3f/e3f13fb3-05f6-0ef0-6c78-1d3046244dd3/0.jpg/600x600bb.jpg" aria-label="Послушать 30-секундное превью: Юлианна Караулова — Москва-река"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/f1/3f/e3f13fb3-05f6-0ef0-6c78-1d3046244dd3/0.jpg/600x600bb.jpg" alt="Обложка трека Юлианна Караулова — Москва-река" loading="lazy"><span class="chart-play"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"></path></svg></span></button>
+          <div class="chart-text">
+            <p class="chart-title">Москва-река</p>
+            <p class="chart-artist">Юлианна Караулова</p>
+          </div>
+          <div class="chart-side">
+            <a class="chart-btn" href="https://music.apple.com/ru/album/%D0%BC%D0%BE%D1%81%D0%BA%D0%B2%D0%B0-%D1%80%D0%B5%D0%BA%D0%B0/6811006675?i=6811006946&amp;uo=4" target="_blank" rel="noopener" title="Полная версия" aria-label="Полная версия: Юлианна Караулова — Москва-река"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M9 7h8v8"></path></svg></a>
+            <span class="chart-time" title="превью 30 секунд">[0:30]</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. Партнёры -->
+  <section id="partners" class="border-t border-white/5 py-16 sm:py-24">
+    <div class="mx-auto max-w-6xl px-5">
+      <div class="reveal">
+        <p class="text-xs font-bold uppercase tracking-[0.2em] text-[var(--pusk-accent-2)]">Партнёры</p>
+        <h2 class="mt-3 text-3xl font-extrabold sm:text-5xl">С кем мы в одной волне</h2>
+      </div>
+      <div class="mt-9 grid gap-5 md:grid-cols-2">
+        <a href="https://online.radiohub.ru/wave-fm-russia" target="_blank" rel="noopener" class="card reveal group flex flex-col gap-5 p-7 transition hover:border-[var(--pusk-accent)]">
+          <div class="flex items-center gap-4">
+            <span class="grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br from-[var(--pusk-accent)] to-[var(--pusk-accent-2)] text-lg font-black text-[#05060f]">RH</span>
+            <div>
+              <p class="text-lg font-bold">RadioHub</p>
+              <p class="text-sm text-[var(--pusk-muted)]">Каталог радиостанций</p>
+            </div>
+          </div>
+          <p class="text-sm leading-relaxed text-[var(--pusk-muted)]">
+            Wave FM — в каталоге RadioHub: страница станции со ссылкой на прямой эфир и описанием.
+          </p>
+          <span class="mt-auto inline-flex items-center gap-2 text-sm font-semibold text-[var(--pusk-accent-2)]">
+            online.radiohub.ru/wave-fm-russia
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="transition group-hover:translate-x-1"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </span>
+        </a>
+        <div class="card reveal flex flex-col gap-5 p-7">
+          <div class="flex items-center gap-4">
+            <span class="grid h-12 w-12 place-items-center rounded-2xl border border-white/10 bg-white/5 text-lg font-black">24</span>
+            <div>
+              <p class="text-lg font-bold">Вещание и техника</p>
+              <p class="text-sm text-[var(--pusk-muted)]">Поток и данные эфира</p>
+            </div>
+          </div>
+          <p class="text-sm leading-relaxed text-[var(--pusk-muted)]">
+            Прямой поток и данные о том, что звучит сейчас, сайт берёт напрямую со станции — поэтому панель плеера и история эфира всегда совпадают с реальным эфиром.
+          </p>
+          <a href="https://myradio24.com/wavefm" target="_blank" rel="noopener" class="mt-auto inline-flex items-center gap-2 text-sm font-semibold text-[var(--pusk-accent-2)]">Страница станции на MyRadio24</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="border-t border-white/5 pb-32 pt-12">
+  <div class="mx-auto flex max-w-6xl flex-col gap-6 px-5 sm:flex-row sm:items-center sm:justify-between">
+    <div class="flex items-center gap-2.5">
+      <span class="grid h-9 w-9 place-items-center rounded-xl bg-gradient-to-br from-[var(--pusk-accent)] to-[var(--pusk-accent-2)] text-base font-black text-[#05060f]">W</span>
+      <span class="text-lg font-extrabold">Wave FM</span>
+    </div>
+    <p class="text-xs text-[var(--pusk-muted)]">© 2026 Wave FM. Онлайн-радиостанция. Все треки принадлежат правообладателям.</p>
+    <nav class="flex flex-wrap gap-5 text-sm text-[var(--pusk-muted)]">
+      <a class="hover:text-white" href="#playlist">Плейлист</a>
+      <a class="hover:text-white" href="#podcasts">Подкасты</a>
+      <a class="hover:text-white" href="#chart">Чарт</a>
+      <a class="hover:text-white" href="#new">Новинки</a>
+      <a class="hover:text-white" href="https://online.radiohub.ru/wave-fm-russia" target="_blank" rel="noopener">RadioHub</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- Нижняя панель проигрывателя -->
+<audio id="wf-stream" preload="none" src="https://myradio24.org/wavefm"></audio>
+<audio id="wf-preview" preload="none"></audio>
+<div id="wf-bar" data-mode="stream" class="fixed inset-x-0 bottom-0 z-50 border-t border-white/10">
+  <div id="wf-bar-progress" class="h-[3px] w-0 bg-gradient-to-r from-[var(--pusk-accent)] to-[var(--pusk-accent-2)] transition-[width] duration-300" style="width: 0%;"></div>
+  <div class="mx-auto flex max-w-6xl items-center gap-3 px-4 pt-3 sm:gap-5 sm:px-5 sm:py-4" style="padding-bottom:max(0.75rem, env(safe-area-inset-bottom))">
+    <button type="button" data-play-toggle="" class="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-gradient-to-br from-[var(--pusk-accent)] to-[var(--pusk-accent-2)] text-[#05060f] transition hover:opacity-90 sm:h-14 sm:w-14 is-playing" aria-label="Включить или поставить на паузу эфир" aria-pressed="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+    </button>
+    <div class="flex min-w-0 flex-1 items-center gap-3">
+      <img id="wf-bar-cover" src="assets/cover-placeholder.svg" alt="" class="hidden h-11 w-11 shrink-0 rounded-xl object-cover sm:block">
+      <div class="min-w-0">
+        <p id="wf-bar-title" class="truncate text-sm font-bold sm:text-base">-</p>
+        <p id="wf-bar-artist" class="truncate text-xs text-[var(--pusk-muted)] sm:text-sm">Wave TOP 40</p>
+      </div>
+    </div>
+    <span id="wf-bar-live" class="hidden shrink-0 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-semibold text-[var(--pusk-muted)] sm:inline-block">в эфире</span>
+    <button type="button" data-stop-preview="" class="grid h-10 w-10 shrink-0 place-items-center rounded-full border border-white/10 text-[var(--pusk-muted)] transition hover:text-white" aria-label="Остановить превью трека">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="6" width="12" height="12" rx="2"></rect></svg>
+    </button>
+    <div class="flex shrink-0 items-center gap-2">
+      <button type="button" data-mute="" class="grid h-10 w-10 place-items-center rounded-full border border-white/10 transition hover:text-white" aria-label="Выключить звук">
+        <svg data-volume-icon="" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H3v6h3l5 4z"></path><path d="M16 9a4 4 0 0 1 0 6"></path></svg>
+      </button>
+      <input data-volume="" type="range" min="0" max="100" value="80" class="w-20 sm:w-32" aria-label="Громкость эфира">
+    </div>
+  </div>
+</div>
+
+<script src="assets/site.js" defer=""></script>
+<script>
+  // Text Loop — перебирающееся слово первого экрана
+  (function () {
+    var words = ['хиты', 'новинки', 'чарт', 'эфир 24/7'];
+    var i = 0, node = document.getElementById('tl-word');
+    if (!node) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { node.textContent = words[0]; return; }
+    setInterval(function () { i = (i + 1) % words.length; node.textContent = words[i]; }, 2600);
+  })();
+</script>
+<script src="assets/shader.js" defer=""></script>
+<div id="pusk-badge" style="position:fixed;bottom:16px;right:16px;z-index:99999;pointer-events:auto;">
+  <a href="https://www.luklukin.ru/zerkala" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:4px;background:rgba(0,0,0,0.5);color:#fff;padding:6px 12px 6px 12px;border-radius:10px;font:500 14px/1.43 Inter,system-ui,sans-serif;text-decoration:none;height:32px;box-sizing:border-box;position:relative;" onmouseover="this.style.opacity='0.85'" onmouseout="this.style.opacity='1'">
+    
+    <span style="color:#a1a1aa;">Зеркало.</span>
+    
+  </a>
+</div>
+
+<div id="volume-booster-visusalizer">
+                    <div class="sound">
+                        <div class="sound-icon"></div>
+                        <div class="sound-wave sound-wave_one"></div>
+                        <div class="sound-wave sound-wave_two"></div>
+                        <div class="sound-wave sound-wave_three"></div>
+                    </div>
+                    <div class="segments-box">
+                        <div data-range="1-20" class="segment"><span></span></div>
+                        <div data-range="21-40" class="segment"><span></span></div>
+                        <div data-range="41-60" class="segment"><span></span></div>
+                        <div data-range="61-80" class="segment"><span></span></div>
+                        <div data-range="81-100" class="segment"><span></span></div>
+                    </div>
+                </div></body></html>

@@ -1,0 +1,58 @@
+/* Wave FM — токены дизайна.
+   Тёмная современная тема: глубокий графит + электрический фиолет и циан.
+   Шрифт проекта — Montserrat (подключён в <head> каждой страницы). */
+
+:root {
+  --pusk-bg: #05060f;
+  --pusk-fg: #eef1fa;
+  --pusk-surface: #0d1020;
+  --pusk-surface-2: #141936;
+  --pusk-muted: #8e96b4;
+  --pusk-accent: #7c5cff;
+  --pusk-accent-2: #22d3ee;
+  --pusk-line: rgba(255, 255, 255, 0.10);
+
+  --pusk-font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --pusk-font-body: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+
+  --pusk-radius: 16px;
+  --pusk-bar: 84px; /* высота нижней панели проигрывателя */
+}
+
+body {
+  background: var(--pusk-bg);
+  color: var(--pusk-fg);
+  font-family: var(--pusk-font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Заголовки — тот же Montserrat, но плотнее и крупнее */
+h1, h2, h3, .font-display {
+  font-family: var(--pusk-font-display);
+  letter-spacing: -0.02em;
+}
+
+.text-gradient {
+  background: linear-gradient(90deg, #a78bfa 0%, #7c5cff 45%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.card {
+  /* без backdrop-filter: размытие фона на каждой карточке (а их больше сорока)
+     заставляло браузер перерисовывать всю страницу при прокрутке */
+  background: var(--pusk-surface);
+  border: 1px solid var(--pusk-line);
+  border-radius: var(--pusk-radius);
+}
+
+/* Появление при скролле */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s ease; }
+.reveal.is-visible { opacity: 1; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; }
+  html { scroll-behavior: auto; }
+}
